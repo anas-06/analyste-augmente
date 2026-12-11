@@ -123,13 +123,15 @@ CONSIGNES_CODE = """Contraintes du code :
 - AGRÈGE avant de tracer un bar/line/pie : ne trace jamais les 25 000 lignes brutes, et ne mets jamais
   une colonne texte en y. Pour compter des offres :
     c = df.groupby("Job Position Type").size().reset_index(name="Nombre d'offres")
-    fig = px.bar(c.sort_values("Nombre d'offres", ascending=False), x="Job Position Type", y="Nombre d'offres", ...)
+    fig = px.bar(c.sort_values("Nombre d'offres", ascending=False), x="Job Position Type", y="Nombre d'offres",
+                 title="...", labels={"Job Position Type": "Type de contrat"})
   pour une évolution dans le temps : df.groupby("Posting Month").size().reset_index(name="Nombre d'offres") ;
   pour une catégorie à beaucoup de valeurs : garde les 10 à 15 plus fréquentes (value_counts().head(15)) ;
 - histogram et box peuvent utiliser les lignes brutes (colonne numérique) ; « Minimum Pay » et
   « Maximum Pay » sont des salaires annuels (unité « $/an »), vides pour 93 % des offres : utilise dropna() ;
 - interdits : open(), os, sys, subprocess, eval, exec, fig.show(), fig.write_html() ;
-- crée UNE figure par graphique recommandé, avec un titre, des axes nommés et les unités ($/an, nombre d'offres...) ;
+- crée UNE figure par graphique recommandé, avec un titre, des axes nommés EN FRANÇAIS via `labels={...}`
+  et les unités ($/an, nombre d'offres...) ;
 - à la fin, la variable `figures` doit être la LISTE des figures Plotly, dans l'ordre de la recommandation.
 Réponds avec un seul bloc ```python ... ```."""
 

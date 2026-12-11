@@ -136,9 +136,35 @@ async def s5(g):
     return s
 
 
+async def s6(g):
+    """Mémoire longue : au-delà de 10 messages, les anciens échanges sont résumés (nœud `memoire`).
+
+    Les 6 premiers échanges sont de vraies questions posées à l'assistant ; la dernière question ne se
+    comprend qu'avec la mémoire (« le premier métier dont on a parlé »).
+    """
+    s = Session(g, "S6")
+    questions = ["Combien d'offres de Data Engineer y a-t-il ?",
+                 "Sur tout le dataset, combien d'offres sont en contrat (Contract) ?",
+                 "Quel intitulé de poste a le plus d'offres ?",
+                 "Combien d'offres de niveau Entry level ?",
+                 "Quelle taille d'entreprise publie le plus d'offres ?",
+                 "Combien d'offres de Data Analyst ?"]
+    for i, q in enumerate(questions, start=1):
+        await s.envoyer({"messages": [HumanMessage(q)]}, f"Échange {i}")
+    r = await s.envoyer({"messages": [HumanMessage("Reprends ma toute première question de cette conversation : "
+                                                   "quel métier concernait-elle, "
+                                                   "et quel est le salaire minimum moyen de ce métier ?")]}, "Question qui dépend de la mémoire")
+    etat = await g.aget_state(s.config)
+    s.log.append("**Résumé de la conversation conservé dans l'état (`resume_conversation`) :**\n\n> "
+                 + (etat.values.get("resume_conversation") or "(aucun résumé)").replace("\n", "\n> ")
+                 + f"\n\nMessages encore présents dans l'état : {len(etat.values['messages'])}.")
+    return s
+
+
 SCENARIOS = {"S1": (s1, "Question sur la documentation"), "S2": (s2, "Question chiffrée sur le dataset"),
              "S3": (s3, "Dashboard jusqu'à l'export"), "S4": (s4, "Boucle de réparation"),
-             "S5": (s5, "Refus puis correction par l'humain")}
+             "S5": (s5, "Refus puis correction par l'humain"),
+             "S6": (s6, "Mémoire longue (résumé de l'historique)")}
 
 
 async def main(noms):

@@ -18,6 +18,7 @@ Voir docs/03_architecture.md, sections 1 à 8.
 """
 import asyncio
 import json
+import re
 import sys
 from contextlib import AsyncExitStack
 from pathlib import Path
@@ -67,6 +68,12 @@ class Route(BaseModel):
     destination: Literal["documentation", "analyse", "visualisation"]
 
 
+class Recherches(BaseModel):
+    raisonnement: str = Field(description="En 1 phrase : le métier concerné et les aspects distincts demandés")
+    requetes: list[str] = Field(min_length=1, max_length=3,
+                                description="1 à 3 requêtes en anglais, une par aspect (métier + aspect)")
+
+
 class EtatAssistant(TypedDict, total=False):
     messages: Annotated[list, add_messages]
     destination: str
@@ -83,10 +90,9 @@ class EtatAssistant(TypedDict, total=False):
 
 SYSTEME_DOC = """Tu es l'assistant documentaire d'un projet d'analyse d'offres d'emploi tech aux États-Unis.
 La documentation est un ensemble de fiches métier O*NET (en anglais). Pour répondre :
-1. appelle TOUJOURS l'outil `chercher_documentation` avant de répondre, même si le sujet te semble absent ;
-   requête en anglais, avec le nom du métier et l'aspect cherché. Si la question porte sur plusieurs aspects
-   (ex. tâches ET logiciels), fais une recherche par aspect (« Data Scientists tasks »,
-   « Data Scientists software skills technology »). 3 recherches au maximum ;
+1. une première série de recherches a déjà été faite (résultats de `chercher_documentation` ci-dessus) ;
+   si un aspect demandé manque ou si les passages sont hors sujet, refais UNE recherche reformulée en
+   anglais (nom du métier + aspect, ex. « Data Scientists software skills technology ») ;
 2. réponds en français, uniquement à partir des passages trouvés ; si un aspect demandé n'apparaît dans
    aucun passage, dis-le au lieu de le déduire d'un autre passage ;
 3. cite chaque source sous la forme (source : <fichier>, section « <section> », p. <page>) ;
@@ -133,7 +139,25 @@ def _demande(etat: EtatAssistant) -> str:
 
 def _contexte(etat: EtatAssistant) -> str:
     r = etat.get("resume_conversation")
-    return f"\n\nRésumé de la conversation précédente (mémoire) :\n{r}" if r else ""
+    return (f"\n\nMÉMOIRE — début de la conversation, résumé dans l'ordre chronologique (les échanges "
+            f"récents suivent dans les messages) :\n{r}\nUtilise ce résumé quand la question renvoie au début de "
+            f"la conversation (« le premier métier », « la question d'avant »...)." if r else "")
+
+
+def _entree(etat: EtatAssistant, n: int = 5) -> list:
+    """Messages donnés à un agent : la mémoire (résumé) EN TÊTE de la conversation, puis les échanges récents.
+
+    Constaté : placé dans le system prompt, le résumé était ignoré par le modèle 7B (« ma première
+    question » était confondue avec une question récente). En tête de conversation, l'ordre
+    chronologique est explicite.
+    """
+    recents = _conversation(etat["messages"], n=n)
+    r = etat.get("resume_conversation")
+    if not r:
+        return recents
+    return [HumanMessage(f"[Mémoire] Début de notre conversation, dans l'ordre (la 1re ligne est ma toute "
+                         f"première question) :\n{r}"),
+            AIMessage("Noté : je tiens compte de ces échanges précédents.")] + recents
 
 
 async def construire_graphe(checkpointer=None):
@@ -164,10 +188,14 @@ async def construire_graphe(checkpointer=None):
         texte = "\n".join(f"{'Utilisateur' if isinstance(m, HumanMessage) else 'Assistant'} : {_texte(m)[:600]}"
                           for m in _conversation(anciens, n=50))
         precedent = etat.get("resume_conversation", "")
-        resume = (await llm.ainvoke(
-            f"Résume en 5 lignes maximum cette conversation entre un utilisateur et un assistant d'analyse "
-            f"de données. Garde les chiffres obtenus, les métiers, colonnes et filtres mentionnés.\n"
-            f"{('Résumé antérieur : ' + precedent) if precedent else ''}\n\n{texte}")).content
+        # On ne résume QUE les échanges qui sortent de la fenêtre, puis on AJOUTE ce résumé au précédent.
+        # Constaté : quand le LLM devait réécrire « résumé antérieur + nouveaux échanges », il perdait
+        # les premiers échanges (le premier métier cité disparaissait de la mémoire).
+        nouveau = (await llm.ainvoke(
+            "Résume ces échanges entre un utilisateur et un assistant d'analyse de données, dans l'ordre "
+            "chronologique, en UNE ligne par question (« - question → réponse »). Garde les chiffres, les "
+            f"métiers, colonnes et filtres.\n\n{texte}")).content.strip()
+        resume = f"{precedent}\n{nouveau}" if precedent else nouveau
         return {"resume_conversation": resume,
                 "messages": [RemoveMessage(id=m.id) for m in anciens]}
 
@@ -196,23 +224,46 @@ Dernière demande : « {question} »"""
 
     # ------------------------------------------------------------ branche documentation (agent RAG)
     async def documentation(etat: EtatAssistant):
-        agent = create_agent(llm, outils_doc, system_prompt=SYSTEME_DOC + _contexte(etat))
-        entree = _conversation(etat["messages"], n=5)
-        res = await agent.ainvoke({"messages": entree}, {"recursion_limit": LIMITE_DOC})
-        nouveaux = res["messages"][len(entree):]
-        # Garde-fou : on ne peut affirmer « la documentation ne contient pas X » qu'après avoir cherché
-        # (constaté : réponse sans aucun appel d'outil, avec une fausse citation « source : N/A »).
-        if not any(isinstance(m, ToolMessage) for m in nouveaux):
-            rappel = HumanMessage("Tu as répondu sans consulter la documentation. Appelle d'abord "
-                                  "`chercher_documentation`, puis réponds à partir des passages trouvés.")
-            res = await agent.ainvoke({"messages": entree + [rappel]}, {"recursion_limit": LIMITE_DOC})
-            nouveaux = res["messages"][len(entree) + 1:]
+        """RAG agentique avec planification des requêtes.
+
+        Constaté avec le modèle 7B : laissé seul, l'agent (1) répondait parfois sans chercher, même après
+        un rappel, avec une fausse citation « source : N/A » ; (2) ne faisait qu'une recherche pour une
+        question à deux aspects (« tâches ET logiciels »). Correction : le LLM décompose d'abord la
+        question en 1 à 3 requêtes (sortie Pydantic), le code les exécute via MCP, puis l'agent ReAct
+        reprend la main avec les passages : il peut encore reformuler ou chercher plus, puis répond.
+        """
+        entree = _entree(etat)
+        historique = "\n".join(_texte(m)[:300] for m in entree[:-1])
+        plan = await asyncio.to_thread(structurer, llm, Recherches, f"""Question de l'utilisateur :
+« {_demande(etat)} »
+Échanges récents (pour comprendre une question de suivi) :
+{historique or "(aucun)"}{_contexte(etat)}
+
+Décompose la question en 1 à 3 requêtes de recherche EN ANGLAIS dans des fiches métier O*NET.
+Une requête par aspect demandé, chacune avec le nom du métier au pluriel et l'aspect, par exemple :
+« Data Scientists tasks », « Data Scientists software skills technology », « Data Scientists median wages ».""")
+        appels = [{"name": "chercher_documentation", "args": {"requete": q, "k": 4}, "id": f"plan_{i}"}
+                  for i, q in enumerate(plan.requetes[:3])]
+        planifies = [AIMessage(content="", tool_calls=appels)]
+        for appel in appels:
+            r = await outils["chercher_documentation"].ainvoke(appel["args"])                  # via MCP
+            texte = "\n".join(b.get("text", "") if isinstance(b, dict) else str(b) for b in r) \
+                if isinstance(r, list) else str(r)
+            planifies.append(ToolMessage(content=texte, tool_call_id=appel["id"], name="chercher_documentation"))
+
+        agent = create_agent(llm, outils_doc, system_prompt=SYSTEME_DOC)
+        res = await agent.ainvoke({"messages": entree + planifies}, {"recursion_limit": LIMITE_DOC})
+        nouveaux = planifies + res["messages"][len(entree) + len(planifies):]
+        final = nouveaux[-1]
+        if isinstance(final, AIMessage) and isinstance(final.content, str):
+            # une absence d'information ne se cite pas : on retire les fausses sources (« source : N/A »)
+            final.content = re.sub(r"\s*\(source\s*:\s*(N/?A|aucune?|none)\s*\)", "", final.content, flags=re.I)
         return {"messages": nouveaux}
 
     # ------------------------------------------------------------ branche analyse (agent ReAct)
     async def analyse(etat: EtatAssistant):
-        agent = create_agent(llm, outils_analyse, system_prompt=SYSTEME_ANALYSE + _contexte(etat))
-        entree = _conversation(etat["messages"], n=5)
+        agent = create_agent(llm, outils_analyse, system_prompt=SYSTEME_ANALYSE)
+        entree = _entree(etat)
         try:
             res = await agent.ainvoke({"messages": entree}, {"recursion_limit": LIMITE_ANALYSE})
             nouveaux = res["messages"][len(entree):]
@@ -224,12 +275,16 @@ Dernière demande : « {question} »"""
                                       "chiffre doit venir d'un résultat d'outil sans erreur : corrige l'appel "
                                       "(noms exacts des colonnes, par ex. le type de contrat est dans "
                                       "« Job Position Type ») et appelle `statistiques`, puis réponds.")
+                premiers = [m for m in nouveaux if isinstance(m, ToolMessage)
+                            or (isinstance(m, AIMessage) and m.tool_calls)]       # tentatives, gardées dans la trace
                 res = await agent.ainvoke({"messages": entree + [rappel]}, {"recursion_limit": LIMITE_ANALYSE})
                 nouveaux = res["messages"][len(entree) + 1:]
                 if not _calcul_reussi(nouveaux):
-                    nouveaux = [AIMessage("Je ne peux pas donner de chiffre sans l'avoir calculé avec un outil, "
-                                          "et le calcul n'a pas abouti. Reformulez la question, par exemple en "
-                                          "précisant la colonne et le filtre.")]
+                    essais = premiers + [m for m in nouveaux if isinstance(m, ToolMessage)
+                                         or (isinstance(m, AIMessage) and m.tool_calls)]
+                    nouveaux = essais + [AIMessage("Je ne peux pas donner de chiffre sans l'avoir calculé avec un "
+                                                   "outil, et le calcul n'a pas abouti. Reformulez la question, par "
+                                                   "exemple en précisant la colonne et le filtre.")]
             return {"messages": nouveaux}
         except Exception as e:  # noqa: BLE001  (ex. GraphRecursionError : boucle bornée atteinte)
             return {"messages": [AIMessage(f"Je n'ai pas pu terminer l'analyse ({type(e).__name__}). "

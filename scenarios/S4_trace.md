@@ -1,57 +1,62 @@
 # S4 — Boucle de réparation
 
-Trace brute produite par `python src/scenarios.py S4` le 2026-12-11 23:42.
+Trace brute produite par `python src/scenarios.py S4` le 2026-12-11 23:52.
 
-### Demande (442 s)
+### Tentative 1 — demande (537 s)
 - **Branche choisie par le routeur :** `visualisation`
-- **Raisonnement du routeur :** L'utilisateur souhaite voir l'évolution mensuelle du salaire minimum médian pour les 5 postes les plus fréquents et un box plot du salaire maximum par taille d'entreprise. Cette demande est clairement dans la branche visualisation.
+- **Raisonnement du routeur :** L'utilisateur demande une heatmap du nombre d'offres par niveau de poste et par année, ainsi que la liste des 10 compétences les plus demandées pour les Data Scientists. Cette demande correspond à une visualisation graphique.
 
 ```text
-[utilisateur] Trace l'évolution mensuelle du salaire minimum médian (offres payées à l'année) pour les 5 intitulés de poste les plus fréquents, et un box plot du salaire maximum par taille d'entreprise.
+[utilisateur] Montre les 10 compétences (colonne Job Skills, liste séparée par des virgules) les plus demandées pour les Data Scientists, puis une heatmap du nombre d'offres par niveau de poste et par année.
 ```
 
 **Journal du pipeline de visualisation :**
 ```text
 Résumé du dataset : 3988 caractères (au lieu de 25114 lignes).
-Recommandation : {"raisonnement": "La demande porte sur l'évolution mensuelle du salaire minimum médian pour les 5 intitulés de poste les plus fréquents, et un box plot du salaire maximum par taille d'entreprise. Les colonnes utiles sont `Job Title`, `Posting Month`, `Minimum Pay` et `Company Size`. Attention à la présence de valeurs manquantes pour `Minimum Pay` et `Maximum Pay`, qui peuvent affecter l'exactitude des box plots.", "graphiques": [{"type": "line", "x": "Posting Month", "y": "Minimum Pay", "couleur": "Job Title", "titre": "Évolution mensuelle du salaire minimum médian par intitulé de poste (5 plus fréquents)", "justification": "Un diagramme en lignes montre l'évolution temporelle du salaire minimum médian pour les 5 intitulés de poste les plus fréquents."}, {"type": "box", "x": "Company Size", "y": "Maximum Pay", "couleur": null, "titre": "Box plot du salaire maximum par taille d'entreprise", "justification": "Un box plot représente la distribution des salaires maximums selon la taille de l'entreprise."}]}
-Essai 1/3 : succès, 2 figure(s) (419 s au total).
+Recommandation : {"raisonnement": "La demande porte sur les compétences les plus demandées pour les Data Scientists et une heatmap du nombre d'offres par niveau de poste et par année. Les colonnes utiles sont `Job Title`, `Job Position Level`, `Posting Year`, et `Job Skills`. Attention à la colonne `Job Skills` qui contient des valeurs textuelles et peut contenir de nombreuses valeurs uniques.", "graphiques": [{"type": "bar", "x": "Job Skills", "y": null, "couleur": "Job Title", "titre": "Compétences les plus demandées pour les Data Scientists", "justification": "Un diagramme en barres montre les compétences les plus fréquentes pour les postes de Data Scientist."}, {"type": "heatmap", "x": "Job Position Level", "y": "Posting Year", "couleur": null, "titre": "Heatmap du nombre d'offres par niveau de poste et par année", "justification": "Une heatmap visualise la fréquence des offres par niveau de poste et par année."}]}
+Essai 1/3 : échec -> ValueError: Value of 'x' is not the name of a column in 'data_frame'. Expected one of ['Job Skills', 'count'] but received: index
+ To use the index, pass it in directly as `df.index`.
+Essai 2/3 : échec -> ValueError: Value of 'x' is not the name of a column in 'data_frame'. Expected one of ['Job Skills', 'count'] but received: index
+ To use the index, pass it in directly as `df.index`.
+Essai 3/3 : succès, 2 figure(s) (515 s au total).
 ```
 
 **Présenté à l'humain (interrupt) :**
-- titres des figures : ['Évolution mensuelle du salaire minimum médian par intitulé de poste (5 plus fréquents)', "Box plot du salaire maximum par taille d'entreprise"]
+- titres des figures : ['Compétences les plus demandées pour les Data Scientists', "Heatmap du nombre d'offres par niveau de poste et par année"]
 
 ```python
 import plotly.express as px
 
-# Filtrage des 5 intitulés de poste les plus fréquents
-top_jobs = ['Software Engineer', 'Data Engineer', 'Business Analyst', 'Data Scientist', 'Developer']
-filtered_df = df[df['Job Title'].isin(top_jobs)]
+# Compétences les plus demandées pour les Data Scientists
+data_skills = df[df["Job Title"] == "Data Scientist"]["Job Skills"].dropna()
+skills_list = data_skills.str.split(', ').explode().value_counts().head(15).reset_index()
+skills_list.columns = ['Job Skills', 'count']
+fig_skills = px.bar(skills_list, x="Job Skills", y="count", color="Job Skills", title="Compétences les plus demandées pour les Data Scientists", labels={"Job Skills": "Compétences", "count": "Nombre d'occurrences"})
+figures = [fig_skills]
 
-# Agrégation pour l'évolution mensuelle du salaire minimum médian
-evolution_salaire = filtered_df.groupby(['Posting Month', 'Job Title']).agg({'Minimum Pay': 'median'}).reset_index()
-evolution_salaire = evolution_salaire.dropna(subset=['Minimum Pay'])
-fig1 = px.line(evolution_salaire, x='Posting Month', y='Minimum Pay', color='Job Title', title='Évolution mensuelle du salaire minimum médian par intitulé de poste (5 plus fréquents)')
-fig1.update_layout(xaxis_title='Mois de publication', yaxis_title='Salaire minimum médian ($/an)')
-
-# Agrégation pour le box plot du salaire maximum par taille d'entreprise
-box_plot = px.box(df.dropna(subset=['Maximum Pay']), x='Company Size', y='Maximum Pay', title='Box plot du salaire maximum par taille d\'entreprise')
-box_plot.update_layout(xaxis_title='Taille de l\'entreprise', yaxis_title='Salaire maximum ($/an)')
-
-# Ajout des figures à la liste
-figures = [fig1, box_plot]
+# Heatmap du nombre d'offres par niveau de poste et par année
+c = df.groupby(["Job Position Level", "Posting Year"]).size().reset_index(name="Nombre d'offres")
+fig_heatmap = px.density_heatmap(c, x="Job Position Level", y="Posting Year", z="Nombre d'offres", title="Heatmap du nombre d'offres par niveau de poste et par année", labels={"z": "Nombre d'offres"})
+figures.append(fig_heatmap)
 ```
 
-### Validation humaine : ok (0 s)
+### Tentative 1 — validation humaine : ok (0 s)
 - **Branche choisie par le routeur :** `visualisation`
-- **Raisonnement du routeur :** L'utilisateur souhaite voir l'évolution mensuelle du salaire minimum médian pour les 5 postes les plus fréquents et un box plot du salaire maximum par taille d'entreprise. Cette demande est clairement dans la branche visualisation.
+- **Raisonnement du routeur :** L'utilisateur demande une heatmap du nombre d'offres par niveau de poste et par année, ainsi que la liste des 10 compétences les plus demandées pour les Data Scientists. Cette demande correspond à une visualisation graphique.
 
 ```text
-[assistant] Dashboard validé et exporté (2 figures) : C:\Users\Hp\agentic-ai\mini-projet-analyste-augmente\dashboards\dashboard_003.html
+[assistant] Dashboard validé et exporté (2 figures) : C:\Users\Hp\agentic-ai\mini-projet-analyste-augmente\dashboards\dashboard_004.html
 ```
 
 **Journal du pipeline de visualisation :**
 ```text
 Résumé du dataset : 3988 caractères (au lieu de 25114 lignes).
-Recommandation : {"raisonnement": "La demande porte sur l'évolution mensuelle du salaire minimum médian pour les 5 intitulés de poste les plus fréquents, et un box plot du salaire maximum par taille d'entreprise. Les colonnes utiles sont `Job Title`, `Posting Month`, `Minimum Pay` et `Company Size`. Attention à la présence de valeurs manquantes pour `Minimum Pay` et `Maximum Pay`, qui peuvent affecter l'exactitude des box plots.", "graphiques": [{"type": "line", "x": "Posting Month", "y": "Minimum Pay", "couleur": "Job Title", "titre": "Évolution mensuelle du salaire minimum médian par intitulé de poste (5 plus fréquents)", "justification": "Un diagramme en lignes montre l'évolution temporelle du salaire minimum médian pour les 5 intitulés de poste les plus fréquents."}, {"type": "box", "x": "Company Size", "y": "Maximum Pay", "couleur": null, "titre": "Box plot du salaire maximum par taille d'entreprise", "justification": "Un box plot représente la distribution des salaires maximums selon la taille de l'entreprise."}]}
-Essai 1/3 : succès, 2 figure(s) (419 s au total).
+Recommandation : {"raisonnement": "La demande porte sur les compétences les plus demandées pour les Data Scientists et une heatmap du nombre d'offres par niveau de poste et par année. Les colonnes utiles sont `Job Title`, `Job Position Level`, `Posting Year`, et `Job Skills`. Attention à la colonne `Job Skills` qui contient des valeurs textuelles et peut contenir de nombreuses valeurs uniques.", "graphiques": [{"type": "bar", "x": "Job Skills", "y": null, "couleur": "Job Title", "titre": "Compétences les plus demandées pour les Data Scientists", "justification": "Un diagramme en barres montre les compétences les plus fréquentes pour les postes de Data Scientist."}, {"type": "heatmap", "x": "Job Position Level", "y": "Posting Year", "couleur": null, "titre": "Heatmap du nombre d'offres par niveau de poste et par année", "justification": "Une heatmap visualise la fréquence des offres par niveau de poste et par année."}]}
+Essai 1/3 : échec -> ValueError: Value of 'x' is not the name of a column in 'data_frame'. Expected one of ['Job Skills', 'count'] but received: index
+ To use the index, pass it in directly as `df.index`.
+Essai 2/3 : échec -> ValueError: Value of 'x' is not the name of a column in 'data_frame'. Expected one of ['Job Skills', 'count'] but received: index
+ To use the index, pass it in directly as `df.index`.
+Essai 3/3 : succès, 2 figure(s) (515 s au total).
 ```
+
+**Réparation réussie à la tentative 1** : erreur d'exécution corrigée par la boucle.

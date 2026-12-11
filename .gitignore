@@ -20,3 +20,6 @@ scenarios_run*.log
 scenarios_err*.log
 rapport_secours.pdf
 
+streamlit_run.log
+scenarios_S6_*.bak
+preview_*.png

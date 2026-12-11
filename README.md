@@ -28,13 +28,16 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 copy .env.example .env                       # puis choisir le modèle (voir ci-dessous)
 ollama pull qwen2.5:7b                       # modèle local recommandé
+ollama create qwen2.5-8k -f Modelfile        # même modèle, contexte 8 192 tokens, température 0
 .\.venv\Scripts\python.exe src\check_setup.py        # doit afficher « OK »
 .\.venv\Scripts\python.exe src\rag.py                # indexe le corpus dans chroma_db/ (une fois)
 .\.venv\Scripts\streamlit.exe run src\app.py         # interface
 ```
 
-`.env` : `LLM_BASE_URL=http://localhost:11434/v1`, `LLM_MODEL=qwen2.5:7b`, `DATASET_PATH=data/dataset.csv`,
+`.env` : `LLM_BASE_URL=http://localhost:11434/v1`, `LLM_MODEL=qwen2.5-8k`, `DATASET_PATH=data/dataset.csv`,
 `CORPUS_DIR=data/corpus`. Avec un modèle local sur CPU, une réponse prend de 30 s à 2 min, un dashboard plusieurs minutes.
+Le contexte par défaut d'Ollama (4 096 tokens) est trop court pour le résumé du dataset et les passages
+RAG : d'où le modèle dérivé `qwen2.5-8k` défini dans `Modelfile`.
 
 Autres points d'entrée :
 
