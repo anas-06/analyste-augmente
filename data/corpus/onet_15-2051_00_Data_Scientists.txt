@@ -1,0 +1,266 @@
+Titre : Data Scientists
+Code O*NET-SOC : 15-2051.00
+Source : https://www.onetonline.org/link/summary/15-2051.00
+Correspond aux Job Title du dataset : Data Scientist, Machine Learning Engineer, Research Scientist, Data Science Engineer
+Licence : O*NET OnLine, U.S. Department of Labor, Employment and Training Administration, CC BY 4.0 (https://www.onetcenter.org/license_db.html). Converti en texte ; menus et liens de navigation retirés.
+
+=== Section : Summary ===
+Develop and implement a set of techniques or analytics applications to transform raw data into meaningful information using data-oriented programming languages and visualization software. Apply data mining, data modeling, natural language processing, and machine learning to extract and analyze information from large structured and unstructured datasets. Visualize, interpret, and report data findings. May create dynamic data reports.
+Also see: Business Intelligence Analysts , Clinical Data Managers
+
+=== Section : Tasks ===
+Analyze, manipulate, or process large sets of data using statistical software.
+Create graphs, charts, or other visualizations to convey the results of data analysis using specialized software.
+Test, validate, and reformulate models to ensure accurate prediction of outcomes of interest.
+Deliver oral or written presentations of the results of mathematical modeling and data analysis to management or other end users.
+Recommend data-driven solutions to key stakeholders.
+Identify business problems or management objectives that can be addressed through data analysis.
+Compare models using statistical performance metrics, such as loss functions or proportion of explained variance.
+Clean and manipulate raw data using statistical software.
+Identify solutions to business problems, such as budgeting, staffing, and marketing decisions, using the results of data analysis.
+Apply feature selection algorithms to models predicting outcomes of interest, such as sales, attrition, and healthcare use.
+Identify relationships and trends or any factors that could affect the results of research.
+Write new functions or applications in programming languages to conduct analyses.
+Read scientific articles, conference papers, or other sources of research to identify emerging analytic trends and technologies.
+Propose solutions in engineering, the sciences, and other fields using mathematical theories and techniques.
+Apply sampling techniques to determine groups to be surveyed or use complete enumeration methods.
+Design surveys, opinion polls, or other instruments to collect data.
+Interview stakeholders to identify questions or problems to address through data analysis.
+
+=== Section : Work Activities ===
+Analyzing Data or Information — Identifying the underlying principles, reasons, or facts of information by breaking down information or data into separate parts.
+Working with Computers — Using computers and computer systems (including hardware and software) to program, write software, set up functions, enter data, or process information.
+Processing Information — Compiling, coding, categorizing, calculating, tabulating, auditing, or verifying information or data.
+Interpreting the Meaning of Information for Others — Translating or explaining what information means and how it can be used.
+Getting Information — Observing, receiving, and otherwise obtaining information from all relevant sources.
+Making Decisions and Solving Problems — Analyzing information and evaluating results to choose the best solution and solve problems.
+Updating and Using Relevant Knowledge — Keeping up-to-date technically and applying new knowledge to your job.
+Communicating with Supervisors, Peers, or Subordinates — Providing information to supervisors, co-workers, and subordinates by telephone, in written form, e-mail, or in person.
+Documenting/Recording Information — Entering, transcribing, recording, storing, or maintaining information in written or electronic/magnetic form.
+Thinking Creatively — Developing, designing, or creating new applications, ideas, relationships, systems, or products, including artistic contributions.
+Identifying Objects, Actions, and Events — Identifying information by categorizing, estimating, recognizing differences or similarities, and detecting changes in circumstances or events.
+Providing Consultation and Advice to Others — Providing guidance and expert advice to management or other groups on technical, systems-, or process-related topics.
+Organizing, Planning, and Prioritizing Work — Developing specific goals and plans to prioritize, organize, and accomplish your work.
+Estimating the Quantifiable Characteristics of Products, Events, or Information — Estimating sizes, distances, and quantities; or determining time, costs, resources, or materials needed to perform a work activity.
+Developing Objectives and Strategies — Establishing long-range objectives and specifying the strategies and actions to achieve them.
+Establishing and Maintaining Interpersonal Relationships — Developing constructive and cooperative working relationships with others, and maintaining them over time.
+
+=== Section : Detailed Work Activities ===
+Analyze data to inform operational decisions or activities.
+Prepare analytical reports.
+Prepare graphics or other visual representations of information.
+Develop scientific or mathematical models.
+Present research results to others.
+Advise others on analytical techniques.
+Select resources needed to accomplish tasks.
+Apply mathematical principles or statistical approaches to solve problems in scientific or applied fields.
+Prepare data for analysis.
+Analyze data to identify or resolve operational problems.
+Analyze business or financial data.
+Analyze data to identify trends or relationships among variables.
+Write computer programming code.
+Update technical knowledge.
+Determine appropriate methods for data analysis.
+Develop procedures to evaluate organizational activities.
+
+=== Section : Work Context ===
+E-Mail — 96% responded “Every day.”
+Spend Time Sitting — 76% responded “Continually or almost continually.”
+Indoors, Environmentally Controlled — 91% responded “Every day.”
+Face-to-Face Discussions with Individuals and Within Teams — 48% responded “Once a week or more but not every day.”
+Importance of Being Exact or Accurate — 40% responded “Extremely important.”
+Determine Tasks, Priorities and Goals — 79% responded “Some freedom.”
+Freedom to Make Decisions — 56% responded “Some freedom.”
+Work With or Contribute to a Work Group or Team — 35% responded “Very important.”
+Duration of Typical Work Week — 63% responded “40 hours.”
+Telephone Conversations — 45% responded “Once a week or more but not every day.”
+Level of Competition — 65% responded “Highly competitive.”
+Time Pressure — 52% responded “Once a week or more but not every day.”
+Spend Time Using Your Hands to Handle, Control, or Feel Objects, Tools, or Controls — 44% responded “Continually or almost continually.”
+Impact of Decisions on Co-workers or Company Results — 44% responded “Moderate results.”
+Contact With Others — 56% responded “Contact with others about half the time.”
+
+=== Section : Job Zone ===
+Title
+Job Zone Four: Considerable Preparation Needed
+Education
+Most of these occupations require a four-year bachelor's degree, but some do not.
+Related Experience
+A considerable amount of work-related skill, knowledge, or experience is needed for these occupations. For example, an accountant must complete four years of college and work for several years in accounting to be considered qualified.
+Job Training
+Employees in these occupations usually need several years of work-related experience, on-the-job training, and/or vocational training.
+Job Zone Examples
+Many of these occupations involve coordinating, supervising, managing, or training others. Examples include real estate brokers, sales managers, database administrators, graphic designers, conservation scientists, art directors, and cost estimators.
+SVP Range
+(7.0 to < 8.0)
+
+=== Section : Training & Credentials ===
+State training
+Local training
+Certifications
+Find certifications nationwide
+
+=== Section : Apprenticeship Opportunities ===
+Example apprenticeship titles for this occupation:
+Data Scientist
+Machine Learning Data Curator
+Specific title(s) listed above are vetted by industry and approved by the U.S. Department of Labor for use in a Registered Apprenticeship Program.
+
+=== Section : Software Skills ===
+Analytical or scientific software — IBM SPSS Statistics Hot Technology ; SAS ; TensorFlow ; The MathWorks MATLAB ; 5 more
+Application server software — Docker Hot Technology ; GitHub Hot Technology ; Kubernetes Hot Technology
+Business intelligence and data analysis software — Alteryx software Hot Technology ; Apache Spark ; Google Looker Analytics Hot Technology ; Microsoft Power BI ; 4 more
+Cloud-based management software — Amazon Web Services AWS SageMaker; Google Cloud software
+Content workflow software — Atlassian JIRA Hot Technology
+Data base management system software — Apache Cassandra Hot Technology ; Apache Hive Hot Technology ; Elasticsearch Hot Technology ; MongoDB Hot Technology ; 4 more
+Data base reporting software — Reporting software
+Data base user interface and query software — Amazon Elastic Compute Cloud EC2 Hot Technology ; Amazon Redshift Hot Technology ; Amazon Web Services AWS software ; PyTorch ; 8 more
+Data mining software — Snowflake
+Development environment software — Apache Kafka Hot Technology ; Go Hot Technology ; Microsoft Azure software ; Ruby Hot Technology ; 6 more
+Enterprise application integration software — Jenkins CI Hot Technology
+Enterprise resource planning ERP software — Management information systems MIS
+Enterprise system management software — Splunk Enterprise Hot Technology
+File versioning software — Git
+Geographic information system — Geographic information system GIS systems
+Industrial control software — Apache MXNet
+Object or component oriented development software — C# Hot Technology ; Oracle Java Hot Technology ; Perl Hot Technology ; Scala Hot Technology ; 7 more
+Object oriented data base management software — PostgreSQL Hot Technology
+Office suite software — Microsoft Office software Hot Technology
+Operating system software — Bash Hot Technology ; Linux Hot Technology ; Shell script Hot Technology ; UNIX Hot Technology ; 1 more
+Presentation software — Microsoft PowerPoint
+Procedure management software — Apache Airflow Hot Technology
+Project management software — Atlassian Confluence Hot Technology
+Spreadsheet software — Microsoft Excel
+Storage networking software — Amazon Simple Storage Service S3
+Web platform development software — JavaScript Hot Technology ; JavaScript Object Notation JSON Hot Technology ; RESTful API
+
+=== Section : Essential Skills ===
+Mathematics — Using mathematics to solve problems.
+Critical Thinking — Using logic and reasoning to identify the strengths and weaknesses of alternative solutions, conclusions, or approaches to problems.
+Reading Comprehension — Understanding written sentences and paragraphs in work-related documents.
+Active Learning — Understanding the implications of new information for both current and future problem-solving and decision-making.
+Speaking — Talking to others to convey information effectively.
+Active Listening — Giving full attention to what other people are saying, taking time to understand the points being made, asking questions as appropriate, and not interrupting at inappropriate times.
+Writing — Communicating effectively in writing as appropriate for the needs of the audience.
+Monitoring — Monitoring/Assessing performance of yourself, other individuals, or organizations to make improvements or take corrective action.
+
+=== Section : Transferable Skills ===
+Complex Problem Solving — Identifying complex problems and reviewing related information to develop and evaluate options and implement solutions.
+Programming — Writing computer programs for various purposes.
+Judgment and Decision Making — Considering the relative costs and benefits of potential actions to choose the most appropriate one.
+Time Management — Managing one's own time and the time of others.
+
+=== Section : Knowledge ===
+Mathematics — Knowledge of arithmetic, algebra, geometry, calculus, statistics, and their applications.
+Computers and Electronics — Knowledge of circuit boards, processors, chips, electronic equipment, and computer hardware and software, including applications and programming.
+English Language — Knowledge of the structure and content of the English language including the meaning and spelling of words, and rules of composition and grammar.
+
+=== Section : Education ===
+How much education does a new hire need to perform a job in this occupation? Respondents said:
+48% responded: Bachelor’s degree required
+44% responded: Master’s degree required
+4% responded: Associate’s degree or other 2-year degree required
+
+=== Section : Abilities ===
+Deductive Reasoning — The ability to apply general rules to specific problems to produce answers that make sense.
+Inductive Reasoning — The ability to combine pieces of information to form general rules or conclusions (includes finding a relationship among seemingly unrelated events).
+Information Ordering — The ability to arrange things or actions in a certain order or pattern according to a specific rule or set of rules (e.g., patterns of numbers, letters, words, pictures, mathematical operations).
+Mathematical Reasoning — The ability to choose the right mathematical methods or formulas to solve a problem.
+Written Comprehension — The ability to read and understand information and ideas presented in writing.
+Near Vision — The ability to see details at close range (within a few feet of the observer).
+Problem Sensitivity — The ability to tell when something is wrong or is likely to go wrong. It does not involve solving the problem, only recognizing that there is a problem.
+Written Expression — The ability to communicate information and ideas in writing so others will understand.
+Category Flexibility — The ability to generate or use different sets of rules for combining or grouping things in different ways.
+Oral Comprehension — The ability to listen to and understand information and ideas presented through spoken words and sentences.
+Number Facility — The ability to add, subtract, multiply, or divide quickly and correctly.
+Oral Expression — The ability to communicate information and ideas in speaking so others will understand.
+Speech Clarity — The ability to speak clearly so others can understand you.
+Flexibility of Closure — The ability to identify or detect a known pattern (a figure, object, word, or sound) that is hidden in other distracting material.
+Originality — The ability to come up with unusual or clever ideas about a given topic or situation, or to develop creative ways to solve a problem.
+Selective Attention — The ability to concentrate on a task over a period of time without being distracted.
+Speech Recognition — The ability to identify and understand the speech of another person.
+Fluency of Ideas — The ability to come up with a number of ideas about a topic (the number of ideas is important, not their quality, correctness, or creativity).
+Speed of Closure — The ability to quickly make sense of, combine, and organize information into meaningful patterns.
+
+=== Section : Interests ===
+Investigative — Work involves studying and researching non-living objects, living organisms, disease or other forms of impairment, or human behavior. Investigative occupations are often associated with physical, life, medical, or social sciences, and can be found in the fields of humanities, mathematics/statistics, information technology, or health care service. Mathematics/Statistics — Work involves developing and applying mathematics and statistical theory and methods. Related occupations
+Mathematics/Statistics — Work involves developing and applying mathematics and statistical theory and methods.
+Conventional — Work involves following procedures and regulations to organize information or data, typically in a business setting. Conventional occupations are often associated with office work, accounting, mathematics/statistics, information technology, finance, or human resources. Mathematics/Statistics — Work involves developing and applying mathematics and statistical theory and methods. Related occupations Information Technology — Work involves designing, developing, testing, and maintaining computer software, hardware, networks, and systems. Related occupations
+Mathematics/Statistics — Work involves developing and applying mathematics and statistical theory and methods.
+Information Technology — Work involves designing, developing, testing, and maintaining computer software, hardware, networks, and systems.
+
+=== Section : Work Styles ===
+Innovation — A tendency to be inventive, to be imaginative, and to adopt new perspectives on ways to accomplish work.
+Achievement Orientation — A tendency to establish and maintain personally challenging work-related goals, set high work-related standards, and exert high effort toward meeting those goals and standards.
+Intellectual Curiosity — A tendency to seek out and acquire new work-related knowledge and obtain a deep understanding of work-related subjects.
+Integrity — A tendency to be honest and ethical at work.
+Attention to Detail — A tendency to be detail-oriented, organized, and thorough in completing work.
+Dependability — A tendency to be reliable, responsible, and consistent in meeting work-related obligations.
+
+=== Section : Wages & Employment Trends ===
+Median wages (2025)
+$57.80 hourly, $120,230 annual
+State wages
+Local wages
+Employment (2025)
+275,600 employees
+Projected growth (2025-2035)
+Much faster than average (7% or higher)
+Projected job openings (2025-2035)
+24,800
+State trends
+Top industries (2025)
+Professional, Scientific, and Technical Services Finance and Insurance
+Source: Bureau of Labor Statistics 2025 wage data external site and 2025-2035 employment projections external site . “Projected growth” represents the estimated change in total employment over the projections period (2025-2035). “Projected job openings” represent openings due to growth and replacement.
+
+=== Section : Job Openings on the Web ===
+State job openings
+Local job openings
+
+=== Section : Related Occupations ===
+19-1029.01 Bioinformatics Scientists Bright Outlook
+15-2099.01 Bioinformatics Technicians Bright Outlook
+15-2041.01 Biostatisticians Bright Outlook
+15-2051.01 Business Intelligence Analysts Bright Outlook
+15-1221.00 Computer and Information Research Scientists Bright Outlook
+13-2099.01 Financial Quantitative Analysts
+15-2021.00 Mathematicians
+15-2031.00 Operations Research Analysts Bright Outlook
+43-9111.00 Statistical Assistants
+15-2041.00 Statisticians Bright Outlook
+
+=== Section : Professional Associations ===
+Disclaimer: Sources are listed to provide additional information on related jobs, specialties, and/or industries. Links to non-DOL Internet sites are provided for your convenience and do not constitute an endorsement.
+O*NET Ally
+Actively assisted with the O*NET data collection, helping to identify occupational experts who can be surveyed about their work in the occupation.
+View the list of Allies
+Academic Data Science Alliance external site
+American Statistical Association external site
+Institute for Operations Research and the Management Sciences external site
+American Mathematical Society external site
+American Medical Informatics Association external site
+Association for Computing Machinery external site
+Association for Data-Driven Marketing and Advertising external site
+Association for Information Science and Technology external site
+Association for the Advancement of Artificial Intelligence external site
+Association for Women in Mathematics external site
+Computing Research Association external site
+Decision Sciences Institute external site
+ESOMAR external site
+IEEE Computer Society external site
+Information Processing Society of Japan external site
+Institute of Mathematical Statistics external site
+International Association for Cryptologic Research external site
+International Association of Computer Science and Information Technology external site
+International Biometric Society external site
+ISACA external site
+Northeast Big Data Innovation Hub external site
+Python Software Foundation external site
+Society for Industrial and Applied Mathematics external site
+Transforming Data with Intelligence external site
+SouthEast SAS Users Group external site
+West Big Data Innovation Hub external site
+Data Science Council of America external site
+CompTIA external site
+International Institute of Business Analysis external site
+Loading...

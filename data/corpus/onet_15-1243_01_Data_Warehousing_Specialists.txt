@@ -1,0 +1,280 @@
+Titre : Data Warehousing Specialists
+Code O*NET-SOC : 15-1243.01
+Source : https://www.onetonline.org/link/summary/15-1243.01
+Correspond aux Job Title du dataset : Data Warehouse Engineer, Analytics Engineer, Business Intelligence Developer
+Licence : O*NET OnLine, U.S. Department of Labor, Employment and Training Administration, CC BY 4.0 (https://www.onetcenter.org/license_db.html). Converti en texte ; menus et liens de navigation retirés.
+
+=== Section : Summary ===
+Design, model, or implement corporate data warehousing activities. Program and configure warehouses of database information and provide support to warehouse users.
+Sample of reported job titles: Data Warehouse Analyst, Data Warehouse Solution Architect
+
+=== Section : Tasks ===
+Develop data warehouse process models, including sourcing, loading, transformation, and extraction.
+Verify the structure, accuracy, or quality of warehouse data.
+Map data between source systems, data warehouses, and data marts.
+Develop and implement data extraction procedures from other systems, such as administration, billing, or claims.
+Design and implement warehouse database structures.
+Develop or maintain standards, such as organization, structure, or nomenclature, for the design of data warehouse elements, such as data architectures, models, tools, and databases.
+Provide or coordinate troubleshooting support for data warehouses.
+Write new programs or modify existing programs to meet customer requirements, using current programming languages and technologies.
+Design, implement, or operate comprehensive data warehouse systems to balance optimization of data access with batch loading and resource utilization factors, according to customer requirements.
+Perform system analysis, data analysis or programming, using a variety of computer languages and procedures.
+Create supporting documentation, such as metadata and diagrams of entity relationships, business processes, and process flow.
+Create or implement metadata processes and frameworks.
+Review designs, codes, test plans, or documentation to ensure quality.
+Create plans, test files, and scripts for data warehouse testing, ranging from unit to integration testing.
+Select methods, techniques, or criteria for data warehousing evaluative procedures.
+Implement business rules via stored procedures, middleware, or other technologies.
+Prepare functional or technical documentation for data warehouses.
+Test software systems or applications for software enhancements or new products.
+
+=== Section : Work Activities ===
+Working with Computers — Using computers and computer systems (including hardware and software) to program, write software, set up functions, enter data, or process information.
+Analyzing Data or Information — Identifying the underlying principles, reasons, or facts of information by breaking down information or data into separate parts.
+Processing Information — Compiling, coding, categorizing, calculating, tabulating, auditing, or verifying information or data.
+Getting Information — Observing, receiving, and otherwise obtaining information from all relevant sources.
+Updating and Using Relevant Knowledge — Keeping up-to-date technically and applying new knowledge to your job.
+Identifying Objects, Actions, and Events — Identifying information by categorizing, estimating, recognizing differences or similarities, and detecting changes in circumstances or events.
+Making Decisions and Solving Problems — Analyzing information and evaluating results to choose the best solution and solve problems.
+Thinking Creatively — Developing, designing, or creating new applications, ideas, relationships, systems, or products, including artistic contributions.
+Communicating with Supervisors, Peers, or Subordinates — Providing information to supervisors, co-workers, and subordinates by telephone, in written form, e-mail, or in person.
+Interpreting the Meaning of Information for Others — Translating or explaining what information means and how it can be used.
+Organizing, Planning, and Prioritizing Work — Developing specific goals and plans to prioritize, organize, and accomplish your work.
+Establishing and Maintaining Interpersonal Relationships — Developing constructive and cooperative working relationships with others, and maintaining them over time.
+Providing Consultation and Advice to Others — Providing guidance and expert advice to management or other groups on technical, systems-, or process-related topics.
+Evaluating Information to Determine Compliance with Standards — Using relevant information and individual judgment to determine whether events or processes comply with laws, regulations, or standards.
+Developing Objectives and Strategies — Establishing long-range objectives and specifying the strategies and actions to achieve them.
+Developing and Building Teams — Encouraging and building mutual trust, respect, and cooperation among team members.
+Documenting/Recording Information — Entering, transcribing, recording, storing, or maintaining information in written or electronic/magnetic form.
+Scheduling Work and Activities — Scheduling events, programs, and activities, as well as the work of others.
+
+=== Section : Detailed Work Activities ===
+Develop models of information or communications systems.
+Evaluate data quality.
+Develop diagrams or flow charts of system operation.
+Develop procedures for data management.
+Create databases to store electronic data.
+Design software applications.
+Write computer programming code.
+Modify software programs to improve performance.
+Troubleshoot issues with computer applications or systems.
+Analyze data to identify trends or relationships among variables.
+Document operational procedures.
+Evaluate project designs to determine adequacy or feasibility.
+Develop performance metrics or standards related to information technology.
+Develop testing routines or procedures.
+Apply information technology to solve business or other applied problems.
+Apply new technologies to improve work processes.
+Test software performance.
+
+=== Section : Work Context ===
+E-Mail — 100% responded “Every day.”
+Spend Time Sitting — 86% responded “Continually or almost continually.”
+Indoors, Environmentally Controlled — 96% responded “Every day.”
+Face-to-Face Discussions with Individuals and Within Teams — 55% responded “Every day.”
+Importance of Being Exact or Accurate — 57% responded “Extremely important.”
+Telephone Conversations — 50% responded “Every day.”
+Work With or Contribute to a Work Group or Team — 52% responded “Very important.”
+Freedom to Make Decisions — 65% responded “Some freedom.”
+Duration of Typical Work Week — 52% responded “40 hours.”
+Determine Tasks, Priorities and Goals — 57% responded “Some freedom.”
+Contact With Others — 39% responded “Contact with others most of the time.”
+Importance of Repeating Same Tasks — 39% responded “Very important.”
+Time Pressure — 48% responded “Once a month or more but not every week.”
+Impact of Decisions on Co-workers or Company Results — 48% responded “Important results.”
+Spend Time Making Repetitive Motions — 26% responded “Continually or almost continually.”
+Coordinate or Lead Others in Accomplishing Work Activities — 35% responded “Important.”
+Level of Competition — 43% responded “Moderately competitive.”
+
+=== Section : Job Zone ===
+Title
+Job Zone Four: Considerable Preparation Needed
+Education
+Most of these occupations require a four-year bachelor's degree, but some do not.
+Related Experience
+A considerable amount of work-related skill, knowledge, or experience is needed for these occupations. For example, an accountant must complete four years of college and work for several years in accounting to be considered qualified.
+Job Training
+Employees in these occupations usually need several years of work-related experience, on-the-job training, and/or vocational training.
+Job Zone Examples
+Many of these occupations involve coordinating, supervising, managing, or training others. Examples include real estate brokers, sales managers, database administrators, graphic designers, conservation scientists, art directors, and cost estimators.
+SVP Range
+(7.0 to < 8.0)
+
+=== Section : Training & Credentials ===
+State training
+Local training
+Certifications
+Find certifications nationwide
+
+=== Section : Software Skills ===
+Analytical or scientific software — IBM SPSS Statistics Hot Technology ; SAS Hot Technology ; StataCorp Stata; The MathWorks MATLAB Hot Technology
+Application server software — Oracle WebLogic Server
+Backup or archival software — Veritas NetBackup
+Business intelligence and data analysis software — IBM Cognos Impromptu; Microsoft Power BI ; Tableau ; TIBCO Spotfire ; 3 more
+Cloud-based management software — IBM WebSphere; Jitterbit; Splunk Enterprise Hot Technology
+Clustering software — Aster Data nCluster; VMware
+Communications server software — IBM Domino
+Configuration management software — Perforce Helix software
+Content workflow software — Atlassian JIRA Hot Technology
+Customer relationship management CRM software — Blackbaud The Raiser's Edge
+Data base management system software — Amazon DynamoDB Hot Technology ; Apache Cassandra Hot Technology ; MongoDB Hot Technology ; Oracle PL/SQL Hot Technology ; 20 more
+Data base reporting software — IBM Netezza TwinFin; Microsoft SQL Server Reporting Services SSRS Hot Technology ; Oracle Business Intelligence Discoverer; SAP Crystal Reports ; 1 more
+Data base user interface and query software — Amazon Elastic Compute Cloud EC2 Hot Technology ; Apache Hive Hot Technology ; MySQL Hot Technology ; Transact-SQL Hot Technology ; 9 more
+Data mining software — Rapid-I RapidMiner; SAP NetWeaver BW; Teradata Parallel Transporter; Teradata Tpump ; 1 more
+Desktop publishing software — Microsoft Publisher
+Development environment software — Apache Kafka Hot Technology ; Eclipse IDE Hot Technology ; Microsoft .NET Framework Hot Technology ; Microsoft Visual Studio Hot Technology ; 8 more
+Document management software — Microsoft SharePoint Hot Technology ; Teradata FastExport
+Electronic mail software — Microsoft Outlook
+Enterprise application integration software — Extensible markup language XML Hot Technology ; IBM InfoSphere DataStage; Microsoft SQL Server Integration Services SSIS Hot Technology ; Talend Open Studio ; 1 more
+Enterprise resource planning ERP software — IBM Clarity Systems Clarity; Microsoft Dynamics; Oracle PeopleSoft Hot Technology ; SAP software Hot Technology ; 5 more
+File versioning software — Apache Subversion SVN Hot Technology
+Financial analysis software — Oracle E-Business Suite Financials
+Geographic information system — ESRI ArcGIS software Hot Technology
+Human resources software — Human resource management software HRMS
+Information retrieval or search software — Apache Avro
+Metadata management software — Informatica software Hot Technology ; Quest Erwin Data Modeler; SAS Data Integration Server; Talend Data Fabric ; 13 more
+Network monitoring software — Nagios
+Object or component oriented development software — Apache Spark Hot Technology ; C# Hot Technology ; Perl Hot Technology ; Scala Hot Technology ; 6 more
+Object oriented data base management software — PostgreSQL Hot Technology
+Office suite software — Microsoft Office software
+Operating system software — Bash Hot Technology ; Red Hat Enterprise Linux Hot Technology ; Shell script Hot Technology ; UNIX Shell Hot Technology ; 9 more
+Portal server software — Apache HTTP Server
+Presentation software — Microsoft PowerPoint
+Process mapping and design software — Microsoft Visio Hot Technology
+Project management software — Microsoft Project Hot Technology
+Requirements analysis and system architecture software — Unified modeling language UML
+Spreadsheet software — Microsoft Excel
+Storage networking software — Amazon Simple Storage Service S3
+Transaction security and virus protection software — McAfee; NortonLifeLock cybersecurity software
+Transaction server software — Customer information control system CICS
+Web platform development software — Ruby on Rails
+Word processing software — Microsoft Word Hot Technology
+
+=== Section : Essential Skills ===
+Critical Thinking — Using logic and reasoning to identify the strengths and weaknesses of alternative solutions, conclusions, or approaches to problems.
+Reading Comprehension — Understanding written sentences and paragraphs in work-related documents.
+Active Listening — Giving full attention to what other people are saying, taking time to understand the points being made, asking questions as appropriate, and not interrupting at inappropriate times.
+Speaking — Talking to others to convey information effectively.
+Writing — Communicating effectively in writing as appropriate for the needs of the audience.
+Active Learning — Understanding the implications of new information for both current and future problem-solving and decision-making.
+Mathematics — Using mathematics to solve problems.
+
+=== Section : Transferable Skills ===
+Programming — Writing computer programs for various purposes.
+Complex Problem Solving — Identifying complex problems and reviewing related information to develop and evaluate options and implement solutions.
+Systems Analysis — Determining how a system should work and how changes in conditions, operations, and the environment will affect outcomes.
+Judgment and Decision Making — Considering the relative costs and benefits of potential actions to choose the most appropriate one.
+Systems Evaluation — Identifying measures or indicators of system performance and the actions needed to improve or correct performance, relative to the goals of the system.
+Coordination — Adjusting actions in relation to others' actions.
+Social Perceptiveness — Being aware of others' reactions and understanding why they react as they do.
+
+=== Section : Knowledge ===
+Computers and Electronics — Knowledge of circuit boards, processors, chips, electronic equipment, and computer hardware and software, including applications and programming.
+Mathematics — Knowledge of arithmetic, algebra, geometry, calculus, statistics, and their applications.
+English Language — Knowledge of the structure and content of the English language including the meaning and spelling of words, and rules of composition and grammar.
+Design — Knowledge of design techniques, tools, and principles involved in production of precision technical plans, blueprints, drawings, and models.
+
+=== Section : Education ===
+How much education does a new hire need to perform a job in this occupation? Respondents said:
+78% responded: Bachelor’s degree required
+4% responded: High school diploma or equivalent required
+4% responded: Post-secondary certificate required
+
+=== Section : Abilities ===
+Information Ordering — The ability to arrange things or actions in a certain order or pattern according to a specific rule or set of rules (e.g., patterns of numbers, letters, words, pictures, mathematical operations).
+Written Comprehension — The ability to read and understand information and ideas presented in writing.
+Deductive Reasoning — The ability to apply general rules to specific problems to produce answers that make sense.
+Inductive Reasoning — The ability to combine pieces of information to form general rules or conclusions (includes finding a relationship among seemingly unrelated events).
+Oral Comprehension — The ability to listen to and understand information and ideas presented through spoken words and sentences.
+Near Vision — The ability to see details at close range (within a few feet of the observer).
+Category Flexibility — The ability to generate or use different sets of rules for combining or grouping things in different ways.
+Oral Expression — The ability to communicate information and ideas in speaking so others will understand.
+Speech Recognition — The ability to identify and understand the speech of another person.
+Written Expression — The ability to communicate information and ideas in writing so others will understand.
+Problem Sensitivity — The ability to tell when something is wrong or is likely to go wrong. It does not involve solving the problem, only recognizing that there is a problem.
+Speech Clarity — The ability to speak clearly so others can understand you.
+Fluency of Ideas — The ability to come up with a number of ideas about a topic (the number of ideas is important, not their quality, correctness, or creativity).
+Mathematical Reasoning — The ability to choose the right mathematical methods or formulas to solve a problem.
+Flexibility of Closure — The ability to identify or detect a known pattern (a figure, object, word, or sound) that is hidden in other distracting material.
+Number Facility — The ability to add, subtract, multiply, or divide quickly and correctly.
+Originality — The ability to come up with unusual or clever ideas about a given topic or situation, or to develop creative ways to solve a problem.
+Selective Attention — The ability to concentrate on a task over a period of time without being distracted.
+
+=== Section : Interests ===
+Conventional — Work involves following procedures and regulations to organize information or data, typically in a business setting. Conventional occupations are often associated with office work, accounting, mathematics/statistics, information technology, finance, or human resources. Information Technology — Work involves designing, developing, testing, and maintaining computer software, hardware, networks, and systems. Related occupations Mathematics/Statistics — Work involves developing and applying mathematics and statistical theory and methods. Related occupations
+Information Technology — Work involves designing, developing, testing, and maintaining computer software, hardware, networks, and systems.
+Mathematics/Statistics — Work involves developing and applying mathematics and statistical theory and methods.
+Investigative — Work involves studying and researching non-living objects, living organisms, disease or other forms of impairment, or human behavior. Investigative occupations are often associated with physical, life, medical, or social sciences, and can be found in the fields of humanities, mathematics/statistics, information technology, or health care service. Mathematics/Statistics — Work involves developing and applying mathematics and statistical theory and methods. Related occupations
+Mathematics/Statistics — Work involves developing and applying mathematics and statistical theory and methods.
+
+=== Section : Work Styles ===
+Intellectual Curiosity — A tendency to seek out and acquire new work-related knowledge and obtain a deep understanding of work-related subjects.
+Cautiousness — A tendency to be careful, deliberate, and risk-avoidant when making work-related decisions or doing work.
+Integrity — A tendency to be honest and ethical at work.
+Attention to Detail — A tendency to be detail-oriented, organized, and thorough in completing work.
+Dependability — A tendency to be reliable, responsible, and consistent in meeting work-related obligations.
+
+=== Section : Wages & Employment Trends ===
+Median wages (2025)
+$67.07 hourly, $139,500 annual
+State wages
+Local wages
+Employment (2025)
+69,500 employees
+Projected growth (2025-2035)
+Much faster than average (7% or higher)
+Projected job openings (2025-2035)
+3,900
+State trends
+Top industries (2025)
+Professional, Scientific, and Technical Services Finance and Insurance
+Source: Bureau of Labor Statistics 2025 wage data external site and 2025-2035 employment projections external site . “Projected growth” represents the estimated change in total employment over the projections period (2025-2035). “Projected job openings” represent openings due to growth and replacement.
+
+=== Section : Job Openings on the Web ===
+State job openings
+Local job openings
+
+=== Section : Related Occupations ===
+15-1299.07 Blockchain Engineers Bright Outlook
+15-2051.01 Business Intelligence Analysts Bright Outlook
+15-1251.00 Computer Programmers
+15-1211.00 Computer Systems Analysts Bright Outlook
+15-1299.08 Computer Systems Engineers/Architects Bright Outlook
+15-2051.00 Data Scientists Bright Outlook
+15-1242.00 Database Administrators
+15-1243.00 Database Architects Bright Outlook
+15-1252.00 Software Developers Bright Outlook
+15-1253.00 Software Quality Assurance Analysts and Testers Bright Outlook
+
+=== Section : Professional Associations ===
+Disclaimer: Sources are listed to provide additional information on related jobs, specialties, and/or industries. Links to non-DOL Internet sites are provided for your convenience and do not constitute an endorsement.
+O*NET Ally
+Actively assisted with the O*NET data collection, helping to identify occupational experts who can be surveyed about their work in the occupation.
+View the list of Allies
+Higher Education Data Warehousing external site
+Association for Computing Machinery external site
+Association for Information Science and Technology external site
+Association for Information Systems external site
+Association for the Advancement of Artificial Intelligence external site
+Association for Women in Computing external site
+Computer Professionals for Social Responsibility external site
+Computing Research Association external site
+IEEE Computer Society external site
+Institute for Operations Research and the Management Sciences external site
+International Association for Computer Information Systems external site
+International Association of Computer Science and Information Technology external site
+International Data Spaces Association external site
+Internet Society external site
+ISACA external site
+National Center for Women and Information Technology external site
+Northeast Big Data Innovation Hub external site
+Society for Industrial and Applied Mathematics external site
+Society for Information Management external site
+The International Association for Data Quality, Governance and Analytics (IADQGA) external site
+Transforming Data with Intelligence external site
+USENIX external site
+Midwest Association for Information Systems external site
+SouthEast SAS Users Group external site
+CompTIA external site
+DAMA International external site
+Loading...

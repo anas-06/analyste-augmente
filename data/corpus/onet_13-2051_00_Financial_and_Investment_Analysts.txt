@@ -1,0 +1,200 @@
+Titre : Financial and Investment Analysts
+Code O*NET-SOC : 13-2051.00
+Source : https://www.onetonline.org/link/summary/13-2051.00
+Correspond aux Job Title du dataset : Financial Analyst, Financial Planning Analyst, Credit Analyst
+Licence : O*NET OnLine, U.S. Department of Labor, Employment and Training Administration, CC BY 4.0 (https://www.onetcenter.org/license_db.html). Converti en texte ; menus et liens de navigation retirés.
+
+=== Section : Summary ===
+Conduct quantitative analyses of information involving investment programs or financial data of public or private institutions, including valuation of businesses.
+Sample of reported job titles: Analyst, Credit Products Officer, Equity Research Analyst, Financial Analyst, Investment Analyst, Planning Analyst, Portfolio Manager, Real Estate Analyst, Securities Analyst, Trust Officer
+
+=== Section : Tasks ===
+Advise clients on aspects of capitalization, such as amounts, sources, or timing.
+Analyze financial or operational performance of companies facing financial difficulties to identify or recommend remedies.
+Assess companies as investments for clients by examining company facilities.
+Collaborate on projects with other professionals, such as lawyers, accountants, or public relations experts.
+Collaborate with investment bankers to attract new corporate clients.
+Conduct financial analyses related to investments in green construction or green retrofitting projects.
+Confer with clients to restructure debt, refinance debt, or raise new debt.
+Create client presentations of plan details.
+Determine the prices at which securities should be syndicated and offered to the public.
+Develop and maintain client relationships.
+Draw charts and graphs, using computer spreadsheets, to illustrate technical reports.
+Employ financial models to develop solutions to financial problems or to assess the financial or capital impact of transactions.
+Evaluate and compare the relative quality of various securities in a given industry.
+Evaluate capital needs of clients and assess market conditions to inform structuring of financial packages.
+Inform investment decisions by analyzing financial information to forecast business, industry, or economic conditions.
+Interpret data on price, yield, stability, future investment-risk trends, economic influences, and other factors affecting investment programs.
+Monitor developments in the fields of industrial technology, business, finance, and economic theory.
+Monitor fundamental economic, industrial, and corporate developments by analyzing information from financial publications and services, investment banking firms, government agencies, trade publications, company sources, or personal interviews.
+Perform securities valuation or pricing.
+Prepare all materials for transactions or execution of deals.
+Prepare plans of action for investment, using financial analyses.
+Present oral or written reports on general economic trends, individual corporations, and entire industries.
+Purchase investments for companies in accordance with company policy.
+Recommend investments and investment timing to companies, investment firm staff, or the public.
+Specialize in green financial instruments, such as socially responsible mutual funds or exchange-traded funds (ETF) that are comprised of green companies.
+Supervise, train, or mentor junior team members.
+
+=== Section : Detailed Work Activities ===
+Analyze business or financial data.
+Determine the value of goods or services.
+Analyze industry trends.
+Apply mathematical models of financial or business conditions.
+Advise others on business or operational matters.
+Advise others on financial matters.
+Analyze market conditions or trends.
+Analyze risks related to investments in green technology.
+Assess financial status of clients.
+Assess risks to business operations.
+Collaborate with others in marketing activities.
+Confer with others about financial matters.
+Create images of data, locations, or products.
+Develop business relationships.
+Develop financial or business plans.
+Evaluate condition of properties.
+Identify strategic business investment opportunities.
+Prepare contracts or other transaction documents.
+Present business-related information to audiences.
+Present work to clients for approval.
+Purchase products or services.
+Recommend investments to clients.
+Supervise employees.
+Train personnel to enhance job skills.
+Update professional knowledge.
+
+=== Section : Job Zone ===
+Title
+Job Zone Four: Considerable Preparation Needed
+Education
+Most of these occupations require a four-year bachelor's degree, but some do not.
+Related Experience
+A considerable amount of work-related skill, knowledge, or experience is needed for these occupations. For example, an accountant must complete four years of college and work for several years in accounting to be considered qualified.
+Job Training
+Employees in these occupations usually need several years of work-related experience, on-the-job training, and/or vocational training.
+Job Zone Examples
+Many of these occupations involve coordinating, supervising, managing, or training others. Examples include real estate brokers, sales managers, database administrators, graphic designers, conservation scientists, art directors, and cost estimators.
+SVP Range
+(7.0 to < 8.0)
+
+=== Section : Training & Credentials ===
+State training
+Local training
+Certifications
+Find certifications nationwide
+State licenses
+
+=== Section : Software Skills ===
+Accounting software — Fund accounting software; Intuit QuickBooks Hot Technology ; Sage 50 Accounting; Tax software
+Analytical or scientific software — IBM SPSS Statistics Hot Technology ; SAS Hot Technology ; StataCorp Stata; The MathWorks MATLAB Hot Technology ; 14 more
+Business intelligence and data analysis software — Alteryx software Hot Technology ; IBM Cognos Impromptu; Microsoft Power BI ; Tableau ; 4 more
+Charting software — Montgomery Investment Technology Utility XL; TickQuest NeoTicker
+Configuration management software — Perforce Helix software
+Customer relationship management CRM software — Salesforce software Hot Technology
+Data base management system software — Apache Hive Hot Technology ; Apache Pig; Teradata Database Hot Technology
+Data base reporting software — Microsoft SQL Server Reporting Services SSRS Hot Technology ; Reporting software; SAP Crystal Reports
+Data base user interface and query software — Microsoft SQL Server Hot Technology ; Oracle Database Hot Technology ; Structured query language SQL ; Yardi software Hot Technology ; 4 more
+Development environment software — Microsoft Visual Basic Hot Technology ; Microsoft Visual Basic for Applications VBA Hot Technology
+Document management software — Microsoft SharePoint Hot Technology ; Microsoft SharePoint Server
+Electronic mail software — Email software; IBM Notes; Microsoft Exchange; Microsoft Outlook
+Enterprise resource planning ERP software — Microsoft Dynamics; Oracle PeopleSoft Hot Technology ; SAP software ; Workday software Hot Technology ; 9 more
+Enterprise system management software — IBM Power Systems software
+Expert system software — Ivorix Neurostrategy Finance; Matheny Pattern Forecaster Plus; NeuroSolutions for MatLab
+Financial analysis software — Delphi Technology; Moody's RiskCalc; Oracle E-Business Suite Financials; Oracle Hyperion Financial Management ; 77 more
+Human resources software — ADP Workforce Now; Human resource management software HRMS
+Information retrieval or search software — dailyVest Investment Personalization Platform; LexisNexis; TradeTools Monthly U.S. Economic Database; Ward Systems Group NeuroShell Trader ; 1 more
+Internet browser software — Web browser software
+Object or component oriented development software — R Hot Technology
+Office suite software — Microsoft Office software
+Presentation software — Apple Keynote; DealMaven PresLink for PowerPoint and Word; Google Slides; Microsoft PowerPoint
+Process mapping and design software — Microsoft Visio Hot Technology
+Project management software — Microsoft Project Hot Technology ; Oracle Primavera Enterprise Project Portfolio Management Hot Technology
+Sales and marketing software — Marketo Marketing Automation Hot Technology
+Spreadsheet software — Apple AppleWorks; Corel QuattroPro; IBM Lotus 1-2-3; Microsoft Excel
+Word processing software — Google Docs Hot Technology ; Microsoft OneNote; Microsoft Word Hot Technology ; Report generation software
+
+=== Section : Interests ===
+Conventional — Work involves following procedures and regulations to organize information or data, typically in a business setting. Conventional occupations are often associated with office work, accounting, mathematics/statistics, information technology, finance, or human resources. Finance — Work involves directing and managing financial activities, such as planning and investments for an individual or organization to generate income. Related occupations Mathematics/Statistics — Work involves developing and applying mathematics and statistical theory and methods. Related occupations Accounting — Work involves examining, analyzing, and interpreting accounting records for financial statements, or maintaining, auditing, or evaluating records and accounts. Related occupations
+Finance — Work involves directing and managing financial activities, such as planning and investments for an individual or organization to generate income.
+Mathematics/Statistics — Work involves developing and applying mathematics and statistical theory and methods.
+Accounting — Work involves examining, analyzing, and interpreting accounting records for financial statements, or maintaining, auditing, or evaluating records and accounts.
+Enterprising — Work involves managing, negotiating, marketing, or selling, typically in a business setting, or leading or advising people in political and legal situations. Enterprising occupations are often associated with business initiatives, sales, marketing/advertising, finance, management/administration, professional advising, public speaking, politics, or law. Finance — Work involves directing and managing financial activities, such as planning and investments for an individual or organization to generate income. Related occupations Business Initiatives — Work involves creating strategic plans or taking actions to expand an organization's business or market share. Related occupations
+Finance — Work involves directing and managing financial activities, such as planning and investments for an individual or organization to generate income.
+Business Initiatives — Work involves creating strategic plans or taking actions to expand an organization's business or market share.
+Investigative — Work involves studying and researching non-living objects, living organisms, disease or other forms of impairment, or human behavior. Investigative occupations are often associated with physical, life, medical, or social sciences, and can be found in the fields of humanities, mathematics/statistics, information technology, or health care service. Mathematics/Statistics — Work involves developing and applying mathematics and statistical theory and methods. Related occupations
+Mathematics/Statistics — Work involves developing and applying mathematics and statistical theory and methods.
+
+=== Section : Work Styles ===
+Achievement Orientation — A tendency to establish and maintain personally challenging work-related goals, set high work-related standards, and exert high effort toward meeting those goals and standards.
+Intellectual Curiosity — A tendency to seek out and acquire new work-related knowledge and obtain a deep understanding of work-related subjects.
+Cautiousness — A tendency to be careful, deliberate, and risk-avoidant when making work-related decisions or doing work.
+Integrity — A tendency to be honest and ethical at work.
+Attention to Detail — A tendency to be detail-oriented, organized, and thorough in completing work.
+Dependability — A tendency to be reliable, responsible, and consistent in meeting work-related obligations.
+
+=== Section : Wages & Employment Trends ===
+Median wages (2025)
+$49.40 hourly, $102,740 annual
+State wages
+Local wages
+Employment (2025)
+377,200 employees
+Projected growth (2025-2035)
+Much faster than average (7% or higher)
+Projected job openings (2025-2035)
+24,700
+State trends
+Top industries (2025)
+Finance and Insurance Professional, Scientific, and Technical Services
+Source: Bureau of Labor Statistics 2025 wage data external site and 2025-2035 employment projections external site . “Projected growth” represents the estimated change in total employment over the projections period (2025-2035). “Projected job openings” represent openings due to growth and replacement.
+
+=== Section : Job Openings on the Web ===
+State job openings
+Local job openings
+
+=== Section : Related Occupations ===
+43-4011.00 Brokerage Clerks
+15-2051.01 Business Intelligence Analysts Bright Outlook
+13-2041.00 Credit Analysts
+11-3031.00 Financial Managers Bright Outlook
+13-2099.01 Financial Quantitative Analysts
+13-2054.00 Financial Risk Specialists Bright Outlook
+11-3031.03 Investment Fund Managers Bright Outlook
+13-2072.00 Loan Officers
+13-2052.00 Personal Financial Advisors
+41-3031.00 Securities, Commodities, and Financial Services Sales Agents
+
+=== Section : Professional Associations ===
+Disclaimer: Sources are listed to provide additional information on related jobs, specialties, and/or industries. Links to non-DOL Internet sites are provided for your convenience and do not constitute an endorsement.
+O*NET Ally
+Actively assisted with the O*NET data collection, helping to identify occupational experts who can be surveyed about their work in the occupation.
+View the list of Allies
+Alternative Investment Management Association external site
+American Bankers Association external site
+American Economic Association external site
+American Finance Association external site
+Association of International Risk Intelligence Professionals external site
+Eastern Finance Association external site
+Financial Management Association International external site
+Financial Women's Association external site
+International Association for Quantitative Finance external site
+International Federation of Accountants external site
+Midwest Economic Association external site
+National Association for Business Economics external site
+National Association of Personal Financial Advisors external site
+Society of Financial Service Professionals external site
+Southern Finance Association external site
+Western Finance Association external site
+Midwest Finance Association external site
+New England Association for Financial Professionals external site
+Northeast Business and Economics Association external site
+Northwest Association for Financial Professionals external site
+Southwestern Finance Association external site
+Association for Financial Professionals external site
+Certified Financial Planner Board of Standards external site
+CFA Institute external site
+Financial Executives International external site
+Financial Industry Regulatory Authority external site
+Financial Planning Association external site
+Investments and Wealth Institute external site
+Loading...

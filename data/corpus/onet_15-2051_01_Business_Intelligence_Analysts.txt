@@ -1,0 +1,275 @@
+Titre : Business Intelligence Analysts
+Code O*NET-SOC : 15-2051.01
+Source : https://www.onetonline.org/link/summary/15-2051.01
+Correspond aux Job Title du dataset : Business Intelligence Analyst, Data Analyst, Data Quality Analyst, Digital Analyst
+Licence : O*NET OnLine, U.S. Department of Labor, Employment and Training Administration, CC BY 4.0 (https://www.onetcenter.org/license_db.html). Converti en texte ; menus et liens de navigation retirés.
+
+=== Section : Summary ===
+Produce financial and market intelligence by querying data repositories and generating periodic reports. Devise methods for identifying data patterns and trends in available information sources.
+Sample of reported job titles: Business Analyst, Business Intelligence Analyst (BI Analyst), Business Intelligence Consultant (BI Consultant), Business Intelligence Coordinator (BI Coordinator), Business Intelligence Specialist (BI Specialist), Competitive Intelligence Analyst, Intelligence Analyst, Market Intelligence Analyst, Market Intelligence Consultant, Strategic Business and Technology Intelligence Consultant
+
+=== Section : Tasks ===
+Generate standard or custom reports summarizing business, financial, or economic data for review by executives, managers, clients, and other stakeholders.
+Maintain or update business intelligence tools, databases, dashboards, systems, or methods.
+Manage timely flow of business intelligence information to users.
+Provide technical support for existing reports, dashboards, or other tools.
+Identify and analyze industry or geographic trends with business strategy implications.
+Document specifications for business intelligence or information technology reports, dashboards, or other outputs.
+Create business intelligence tools or systems, including design of related databases, spreadsheets, or outputs.
+Collect business intelligence data from available industry reports, public information, field reports, or purchased sources.
+Disseminate information regarding tools, reports, or metadata enhancements.
+Conduct or coordinate tests to ensure that intelligence is consistent with defined needs.
+Synthesize current business intelligence or trend data to support recommendations for action.
+Analyze competitive market strategies through analysis of related product, market, or share trends.
+Identify or monitor current and potential customers, using business intelligence tools.
+Communicate with customers, competitors, suppliers, professional organizations, or others to stay abreast of industry or business trends.
+Maintain library of model documents, templates, or other reusable knowledge assets.
+Create or review technical design documentation to ensure the accurate development of reporting solutions.
+Analyze technology trends to identify markets for future product development or to improve sales of existing products.
+
+=== Section : Work Activities ===
+Analyzing Data or Information — Identifying the underlying principles, reasons, or facts of information by breaking down information or data into separate parts.
+Working with Computers — Using computers and computer systems (including hardware and software) to program, write software, set up functions, enter data, or process information.
+Processing Information — Compiling, coding, categorizing, calculating, tabulating, auditing, or verifying information or data.
+Interpreting the Meaning of Information for Others — Translating or explaining what information means and how it can be used.
+Getting Information — Observing, receiving, and otherwise obtaining information from all relevant sources.
+Communicating with Supervisors, Peers, or Subordinates — Providing information to supervisors, co-workers, and subordinates by telephone, in written form, e-mail, or in person.
+Updating and Using Relevant Knowledge — Keeping up-to-date technically and applying new knowledge to your job.
+Organizing, Planning, and Prioritizing Work — Developing specific goals and plans to prioritize, organize, and accomplish your work.
+Identifying Objects, Actions, and Events — Identifying information by categorizing, estimating, recognizing differences or similarities, and detecting changes in circumstances or events.
+Making Decisions and Solving Problems — Analyzing information and evaluating results to choose the best solution and solve problems.
+Thinking Creatively — Developing, designing, or creating new applications, ideas, relationships, systems, or products, including artistic contributions.
+Establishing and Maintaining Interpersonal Relationships — Developing constructive and cooperative working relationships with others, and maintaining them over time.
+Documenting/Recording Information — Entering, transcribing, recording, storing, or maintaining information in written or electronic/magnetic form.
+Providing Consultation and Advice to Others — Providing guidance and expert advice to management or other groups on technical, systems-, or process-related topics.
+Estimating the Quantifiable Characteristics of Products, Events, or Information — Estimating sizes, distances, and quantities; or determining time, costs, resources, or materials needed to perform a work activity.
+Evaluating Information to Determine Compliance with Standards — Using relevant information and individual judgment to determine whether events or processes comply with laws, regulations, or standards.
+Developing Objectives and Strategies — Establishing long-range objectives and specifying the strategies and actions to achieve them.
+Communicating with People Outside the Organization — Communicating with people outside the organization, representing the organization to customers, the public, government, and other external sources. This information can be exchanged in person, in writing, or by telephone or e-mail.
+
+=== Section : Detailed Work Activities ===
+Prepare analytical reports.
+Update computer database information.
+Develop information communication procedures.
+Provide technical support for software maintenance or use.
+Analyze market or customer related data.
+Create databases to store electronic data.
+Document operational procedures.
+Collect data about customer needs.
+Report information to managers or other personnel.
+Update knowledge about emerging industry or technology trends.
+Develop models of information or communications systems.
+Document technical specifications or requirements.
+
+=== Section : Work Context ===
+E-Mail — 95% responded “Every day.”
+Spend Time Sitting — 77% responded “Continually or almost continually.”
+Importance of Being Exact or Accurate — 64% responded “Extremely important.”
+Determine Tasks, Priorities and Goals — 55% responded “Some freedom.”
+Freedom to Make Decisions — 64% responded “Some freedom.”
+Indoors, Environmentally Controlled — 81% responded “Every day.”
+Face-to-Face Discussions with Individuals and Within Teams — 63% responded “Once a week or more but not every day.”
+Telephone Conversations — 47% responded “Once a week or more but not every day.”
+Work With or Contribute to a Work Group or Team — 43% responded “Very important.”
+Time Pressure — 50% responded “Once a week or more but not every day.”
+Duration of Typical Work Week — 67% responded “40 hours.”
+Impact of Decisions on Co-workers or Company Results — 50% responded “Important results.”
+Contact With Others — 36% responded “Contact with others about half the time.”
+Level of Competition — 45% responded “Moderately competitive.”
+Coordinate or Lead Others in Accomplishing Work Activities — 38% responded “Important.”
+Written Letters and Memos — 29% responded “Every day.”
+Frequency of Decision Making — 36% responded “Once a month or more but not every week.”
+Work Outcomes and Results of Other Workers — 38% responded “Limited responsibility.”
+
+=== Section : Job Zone ===
+Title
+Job Zone Four: Considerable Preparation Needed
+Education
+Most of these occupations require a four-year bachelor's degree, but some do not.
+Related Experience
+A considerable amount of work-related skill, knowledge, or experience is needed for these occupations. For example, an accountant must complete four years of college and work for several years in accounting to be considered qualified.
+Job Training
+Employees in these occupations usually need several years of work-related experience, on-the-job training, and/or vocational training.
+Job Zone Examples
+Many of these occupations involve coordinating, supervising, managing, or training others. Examples include real estate brokers, sales managers, database administrators, graphic designers, conservation scientists, art directors, and cost estimators.
+SVP Range
+(7.0 to < 8.0)
+
+=== Section : Training & Credentials ===
+State training
+Local training
+Certifications
+Find certifications nationwide
+
+=== Section : Apprenticeship Opportunities ===
+Example apprenticeship titles for this occupation:
+Business Intelligence Engineer
+Specific title(s) listed above are vetted by industry and approved by the U.S. Department of Labor for use in a Registered Apprenticeship Program.
+
+=== Section : Software Skills ===
+Access software — Citrix cloud computing software
+Accounting software — Fund accounting software; Tax software
+Analytical or scientific software — IBM SPSS Statistics Hot Technology ; Minitab; SAS ; The MathWorks MATLAB Hot Technology ; 2 more
+Application server software — GitHub Hot Technology ; Oracle WebLogic Server; Red Hat WildFly
+Backup or archival software — Veritas NetBackup
+Business intelligence and data analysis software — Alteryx software Hot Technology ; Apache Spark Hot Technology ; Google Looker Analytics Hot Technology ; Microsoft Power BI ; 5 more
+Cloud-based management software — IBM WebSphere; Oracle Cloud software Hot Technology ; Splunk Enterprise Hot Technology
+Communications server software — IBM Domino
+Computer aided design CAD software — PTC Creo Parametric
+Content workflow software — Atlassian JIRA Hot Technology
+Customer relationship management CRM software — Blackbaud The Raiser's Edge; Oracle Eloqua; Oracle Siebel Marketing Resource Management; Salesforce software
+Data base management system software — Amazon DynamoDB Hot Technology ; Apache Hive Hot Technology ; Elasticsearch Hot Technology ; Oracle PL/SQL Hot Technology ; 9 more
+Data base reporting software — Microsoft SQL Server Reporting Services SSRS Hot Technology ; Reporting software; SAP Crystal Reports; SiSense Prism ; 4 more
+Data base user interface and query software — Airtable; Amazon Elastic Compute Cloud EC2 Hot Technology ; IBM DB2 Hot Technology ; Transact-SQL Hot Technology ; 10 more
+Data mining software — Data warehouse software; Google Analytics Hot Technology ; Informatica Data Explorer; Snowflake ; 1 more
+Desktop communications software — Eko; Skype
+Desktop publishing software — Microsoft Publisher
+Development environment software — Apache Kafka Hot Technology ; Go Hot Technology ; Microsoft PowerShell Hot Technology ; Oracle SQL Developer Hot Technology ; 14 more
+Document management software — Adobe Acrobat Hot Technology ; Microsoft SharePoint Hot Technology
+Electronic mail software — IBM Notes; Microsoft Exchange; Microsoft Outlook Hot Technology
+Enterprise application integration software — Extensible markup language XML Hot Technology ; Microsoft Power Automate Hot Technology ; Microsoft Power Platform software Hot Technology ; Microsoft SQL Server Integration Services SSIS Hot Technology ; 2 more
+Enterprise resource planning ERP software — Microsoft Dynamics; Oracle PeopleSoft Hot Technology ; SAP ERP Hot Technology ; SAP software ; 7 more
+Enterprise system management software — IBM Power Systems software
+File versioning software — Git Hot Technology
+Financial analysis software — Delphi Technology; IBM Unica Enterprise; Oracle E-Business Suite Financials
+Geographic information system — ESRI ArcGIS software Hot Technology ; Geographic information system GIS software
+Graphical user interface development software — Salesforce Visualforce
+Human resources software — Human resource management software HRMS; Oracle Taleo
+Information retrieval or search software — LexisNexis
+Medical software — Epic Systems Hot Technology ; Medical condition coding software; Medical procedure coding software; MEDITECH software Hot Technology ; 1 more
+Metadata management software — Data modeling software; Informatica software Hot Technology ; Quest Erwin Data Modeler
+Network monitoring software — Nagios; Wireshark
+Network security and virtual private network VPN equipment software — Virtual private networking VPN software
+Object or component oriented development software — C# Hot Technology ; jQuery Hot Technology ; Scala Hot Technology ; Swift Hot Technology ; 9 more
+Object oriented data base management software — Hibernate ORM Hot Technology ; PostgreSQL Hot Technology
+Office suite software — Microsoft Office software
+Operating system software — Bash Hot Technology ; Microsoft Windows Server Hot Technology ; Red Hat Enterprise Linux Hot Technology ; UNIX Shell Hot Technology ; 8 more
+Portal server software — Apache HTTP Server
+Presentation software — Google Slides; Microsoft PowerPoint
+Process mapping and design software — Microsoft Visio Hot Technology
+Program testing software — Hewlett Packard LoadRunner
+Project management software — Atlassian Confluence Hot Technology ; Microsoft Project Hot Technology ; Oracle Primavera Enterprise Project Portfolio Management Hot Technology
+Requirements analysis and system architecture software — Unified modeling language UML
+Sales and marketing software — Google Ads; Marketo Marketing Automation Hot Technology
+Spreadsheet software — Microsoft Excel
+Transaction security and virus protection software — McAfee; NortonLifeLock cybersecurity software
+Transaction server software — Customer information control system CICS
+Video creation and editing software — YouTube
+Web page creation and editing software — Adobe Dreamweaver; Facebook Hot Technology ; Google Sites
+Web platform development software — AJAX Hot Technology ; Apache Tomcat Hot Technology ; Django Hot Technology ; Microsoft ASP.NET Hot Technology ; 13 more
+Word processing software — Google Docs Hot Technology ; Microsoft Word Hot Technology
+
+=== Section : Essential Skills ===
+Reading Comprehension — Understanding written sentences and paragraphs in work-related documents.
+Active Learning — Understanding the implications of new information for both current and future problem-solving and decision-making.
+Active Listening — Giving full attention to what other people are saying, taking time to understand the points being made, asking questions as appropriate, and not interrupting at inappropriate times.
+Critical Thinking — Using logic and reasoning to identify the strengths and weaknesses of alternative solutions, conclusions, or approaches to problems.
+Speaking — Talking to others to convey information effectively.
+Writing — Communicating effectively in writing as appropriate for the needs of the audience.
+Mathematics — Using mathematics to solve problems.
+Monitoring — Monitoring/Assessing performance of yourself, other individuals, or organizations to make improvements or take corrective action.
+Learning Strategies — Selecting and using training/instructional methods and procedures appropriate for the situation when learning or teaching new things.
+
+=== Section : Transferable Skills ===
+Judgment and Decision Making — Considering the relative costs and benefits of potential actions to choose the most appropriate one.
+Complex Problem Solving — Identifying complex problems and reviewing related information to develop and evaluate options and implement solutions.
+Systems Analysis — Determining how a system should work and how changes in conditions, operations, and the environment will affect outcomes.
+Systems Evaluation — Identifying measures or indicators of system performance and the actions needed to improve or correct performance, relative to the goals of the system.
+Time Management — Managing one's own time and the time of others.
+Coordination — Adjusting actions in relation to others' actions.
+Instructing — Teaching others how to do something.
+
+=== Section : Knowledge ===
+Computers and Electronics — Knowledge of circuit boards, processors, chips, electronic equipment, and computer hardware and software, including applications and programming.
+Mathematics — Knowledge of arithmetic, algebra, geometry, calculus, statistics, and their applications.
+English Language — Knowledge of the structure and content of the English language including the meaning and spelling of words, and rules of composition and grammar.
+Administration and Management — Knowledge of business and management principles involved in strategic planning, resource allocation, human resources modeling, leadership technique, production methods, and coordination of people and resources.
+Customer and Personal Service — Knowledge of principles and processes for providing customer and personal services. This includes customer needs assessment, meeting quality standards for services, and evaluation of customer satisfaction.
+Economics and Accounting — Knowledge of economic and accounting principles and practices, the financial markets, banking, and the analysis and reporting of financial data.
+
+=== Section : Education ===
+How much education does a new hire need to perform a job in this occupation? Respondents said:
+68% responded: Bachelor’s degree required
+23% responded: Master’s degree required
+5% responded: Associate’s degree or other 2-year degree required
+
+=== Section : Abilities ===
+Inductive Reasoning — The ability to combine pieces of information to form general rules or conclusions (includes finding a relationship among seemingly unrelated events).
+Oral Comprehension — The ability to listen to and understand information and ideas presented through spoken words and sentences.
+Oral Expression — The ability to communicate information and ideas in speaking so others will understand.
+Written Comprehension — The ability to read and understand information and ideas presented in writing.
+Written Expression — The ability to communicate information and ideas in writing so others will understand.
+Deductive Reasoning — The ability to apply general rules to specific problems to produce answers that make sense.
+Category Flexibility — The ability to generate or use different sets of rules for combining or grouping things in different ways.
+Information Ordering — The ability to arrange things or actions in a certain order or pattern according to a specific rule or set of rules (e.g., patterns of numbers, letters, words, pictures, mathematical operations).
+Mathematical Reasoning — The ability to choose the right mathematical methods or formulas to solve a problem.
+Speech Clarity — The ability to speak clearly so others can understand you.
+Fluency of Ideas — The ability to come up with a number of ideas about a topic (the number of ideas is important, not their quality, correctness, or creativity).
+Speech Recognition — The ability to identify and understand the speech of another person.
+Flexibility of Closure — The ability to identify or detect a known pattern (a figure, object, word, or sound) that is hidden in other distracting material.
+Problem Sensitivity — The ability to tell when something is wrong or is likely to go wrong. It does not involve solving the problem, only recognizing that there is a problem.
+Near Vision — The ability to see details at close range (within a few feet of the observer).
+Number Facility — The ability to add, subtract, multiply, or divide quickly and correctly.
+Originality — The ability to come up with unusual or clever ideas about a given topic or situation, or to develop creative ways to solve a problem.
+
+=== Section : Interests ===
+Conventional — Work involves following procedures and regulations to organize information or data, typically in a business setting. Conventional occupations are often associated with office work, accounting, mathematics/statistics, information technology, finance, or human resources. Information Technology — Work involves designing, developing, testing, and maintaining computer software, hardware, networks, and systems. Related occupations Mathematics/Statistics — Work involves developing and applying mathematics and statistical theory and methods. Related occupations Finance — Work involves directing and managing financial activities, such as planning and investments for an individual or organization to generate income. Related occupations Accounting — Work involves examining, analyzing, and interpreting accounting records for financial statements, or maintaining, auditing, or evaluating records and accounts. Related occupations Office Work — Work involves clerical and administrative tasks for an organization such as answering phones, bookkeeping, updating records, scheduling appointments or meetings, and editing of documents and files. Related occupations
+Information Technology — Work involves designing, developing, testing, and maintaining computer software, hardware, networks, and systems.
+Mathematics/Statistics — Work involves developing and applying mathematics and statistical theory and methods.
+Finance — Work involves directing and managing financial activities, such as planning and investments for an individual or organization to generate income.
+Accounting — Work involves examining, analyzing, and interpreting accounting records for financial statements, or maintaining, auditing, or evaluating records and accounts.
+Office Work — Work involves clerical and administrative tasks for an organization such as answering phones, bookkeeping, updating records, scheduling appointments or meetings, and editing of documents and files.
+Investigative — Work involves studying and researching non-living objects, living organisms, disease or other forms of impairment, or human behavior. Investigative occupations are often associated with physical, life, medical, or social sciences, and can be found in the fields of humanities, mathematics/statistics, information technology, or health care service. Mathematics/Statistics — Work involves developing and applying mathematics and statistical theory and methods. Related occupations
+Mathematics/Statistics — Work involves developing and applying mathematics and statistical theory and methods.
+Enterprising — Work involves managing, negotiating, marketing, or selling, typically in a business setting, or leading or advising people in political and legal situations. Enterprising occupations are often associated with business initiatives, sales, marketing/advertising, finance, management/administration, professional advising, public speaking, politics, or law. Finance — Work involves directing and managing financial activities, such as planning and investments for an individual or organization to generate income. Related occupations
+Finance — Work involves directing and managing financial activities, such as planning and investments for an individual or organization to generate income.
+
+=== Section : Work Styles ===
+Achievement Orientation — A tendency to establish and maintain personally challenging work-related goals, set high work-related standards, and exert high effort toward meeting those goals and standards.
+Integrity — A tendency to be honest and ethical at work.
+Attention to Detail — A tendency to be detail-oriented, organized, and thorough in completing work.
+Dependability — A tendency to be reliable, responsible, and consistent in meeting work-related obligations.
+
+=== Section : Wages & Employment Trends ===
+Median wages (2025)
+$57.80 hourly, $120,230 annual
+State wages
+Local wages
+Employment (2025)
+275,600 employees
+Projected growth (2025-2035)
+Much faster than average (7% or higher)
+Projected job openings (2025-2035)
+24,800
+State trends
+Top industries (2025)
+Professional, Scientific, and Technical Services Finance and Insurance
+Source: Bureau of Labor Statistics 2025 wage data external site and 2025-2035 employment projections external site . “Projected growth” represents the estimated change in total employment over the projections period (2025-2035). “Projected job openings” represent openings due to growth and replacement.
+
+=== Section : Job Openings on the Web ===
+State job openings
+Local job openings
+
+=== Section : Related Occupations ===
+15-2051.02 Clinical Data Managers Bright Outlook
+15-1211.00 Computer Systems Analysts Bright Outlook
+15-2051.00 Data Scientists Bright Outlook
+15-1299.03 Document Management Specialists Bright Outlook
+13-2054.00 Financial Risk Specialists Bright Outlook
+13-1161.00 Market Research Analysts and Marketing Specialists Bright Outlook
+11-2021.00 Marketing Managers Bright Outlook
+15-2031.00 Operations Research Analysts Bright Outlook
+13-1161.01 Search Marketing Strategists Bright Outlook
+43-9111.00 Statistical Assistants
+
+=== Section : Professional Associations ===
+Disclaimer: Sources are listed to provide additional information on related jobs, specialties, and/or industries. Links to non-DOL Internet sites are provided for your convenience and do not constitute an endorsement.
+O*NET Ally
+Actively assisted with the O*NET data collection, helping to identify occupational experts who can be surveyed about their work in the occupation.
+View the list of Allies
+Insights Association external site
+Association for Institutional Research external site
+Special Libraries Association external site
+Strategic and Competitive Intelligence Professionals external site
+International Institute of Business Analysis external site
+Loading...

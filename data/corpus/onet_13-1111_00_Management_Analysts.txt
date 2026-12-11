@@ -1,0 +1,318 @@
+Titre : Management Analysts
+Code O*NET-SOC : 13-1111.00
+Source : https://www.onetonline.org/link/summary/13-1111.00
+Correspond aux Job Title du dataset : Business Analyst, Business Consultant, Business Process Analyst, Operations Analyst
+Licence : O*NET OnLine, U.S. Department of Labor, Employment and Training Administration, CC BY 4.0 (https://www.onetcenter.org/license_db.html). Converti en texte ; menus et liens de navigation retirés.
+
+=== Section : Summary ===
+Conduct organizational studies and evaluations, design systems and procedures, conduct work simplification and measurement studies, and prepare operations and procedures manuals to assist management in operating more efficiently and effectively. Includes program analysts and management consultants.
+Sample of reported job titles: Administrative Analyst, Business Analyst, Business Consultant, Employment Programs Analyst, Management Analyst, Management Consultant, Organizational Development Consultant, Performance Management Analyst, Program Management Analyst
+
+=== Section : Tasks ===
+Gather and organize information on problems or procedures.
+Confer with personnel concerned to ensure successful functioning of newly implemented systems or procedures.
+Analyze data gathered and develop solutions or alternative methods of proceeding.
+Document findings of study and prepare recommendations for implementation of new systems, procedures, or organizational changes.
+Plan study of work problems and procedures, such as organizational change, communications, information flow, integrated production methods, inventory control, or cost analysis.
+Interview personnel and conduct on-site observation to ascertain unit functions, work performed, and methods, equipment, and personnel used.
+Prepare manuals and train workers in use of new forms, reports, procedures or equipment, according to organizational policy.
+Review forms and reports and confer with management and users about format, distribution, and purpose, identifying problems and improvements.
+Develop and implement records management program for filing, protection, and retrieval of records, and assure compliance with program.
+Design, evaluate, recommend, and approve changes of forms and reports.
+Recommend purchase of storage equipment and design area layout to locate equipment in space available.
+
+=== Section : Work Activities ===
+Getting Information — Observing, receiving, and otherwise obtaining information from all relevant sources.
+Communicating with Supervisors, Peers, or Subordinates — Providing information to supervisors, co-workers, and subordinates by telephone, in written form, e-mail, or in person.
+Establishing and Maintaining Interpersonal Relationships — Developing constructive and cooperative working relationships with others, and maintaining them over time.
+Making Decisions and Solving Problems — Analyzing information and evaluating results to choose the best solution and solve problems.
+Providing Consultation and Advice to Others — Providing guidance and expert advice to management or other groups on technical, systems-, or process-related topics.
+Analyzing Data or Information — Identifying the underlying principles, reasons, or facts of information by breaking down information or data into separate parts.
+Developing Objectives and Strategies — Establishing long-range objectives and specifying the strategies and actions to achieve them.
+Interpreting the Meaning of Information for Others — Translating or explaining what information means and how it can be used.
+Communicating with People Outside the Organization — Communicating with people outside the organization, representing the organization to customers, the public, government, and other external sources. This information can be exchanged in person, in writing, or by telephone or e-mail.
+Organizing, Planning, and Prioritizing Work — Developing specific goals and plans to prioritize, organize, and accomplish your work.
+Working with Computers — Using computers and computer systems (including hardware and software) to program, write software, set up functions, enter data, or process information.
+Updating and Using Relevant Knowledge — Keeping up-to-date technically and applying new knowledge to your job.
+Processing Information — Compiling, coding, categorizing, calculating, tabulating, auditing, or verifying information or data.
+Thinking Creatively — Developing, designing, or creating new applications, ideas, relationships, systems, or products, including artistic contributions.
+Documenting/Recording Information — Entering, transcribing, recording, storing, or maintaining information in written or electronic/magnetic form.
+Identifying Objects, Actions, and Events — Identifying information by categorizing, estimating, recognizing differences or similarities, and detecting changes in circumstances or events.
+Resolving Conflicts and Negotiating with Others — Handling complaints, settling disputes, and resolving grievances and conflicts, or otherwise negotiating with others.
+Selling or Influencing Others — Convincing others to buy merchandise/goods or to otherwise change their minds or actions.
+Developing and Building Teams — Encouraging and building mutual trust, respect, and cooperation among team members.
+Evaluating Information to Determine Compliance with Standards — Using relevant information and individual judgment to determine whether events or processes comply with laws, regulations, or standards.
+Monitoring Processes, Materials, or Surroundings — Monitoring and reviewing information from materials, events, or the environment, to detect or assess problems.
+Coaching and Developing Others — Identifying the developmental needs of others and coaching, mentoring, or otherwise helping others to improve their knowledge or skills.
+Training and Teaching Others — Identifying the educational needs of others, developing formal educational or training programs or classes, and teaching or instructing others.
+Coordinating the Work and Activities of Others — Getting members of a group to work together to accomplish tasks.
+Judging the Qualities of Objects, Services, or People — Assessing the value, importance, or quality of things or people.
+Estimating the Quantifiable Characteristics of Products, Events, or Information — Estimating sizes, distances, and quantities; or determining time, costs, resources, or materials needed to perform a work activity.
+Scheduling Work and Activities — Scheduling events, programs, and activities, as well as the work of others.
+Monitoring and Controlling Resources — Monitoring and controlling resources and overseeing the spending of money.
+Performing Administrative Activities — Performing day-to-day administrative tasks such as maintaining information files and processing paperwork.
+Guiding, Directing, and Motivating Subordinates — Providing guidance and direction to subordinates, including setting performance standards and monitoring performance.
+
+=== Section : Detailed Work Activities ===
+Confer with personnel to coordinate business operations.
+Gather organizational performance information.
+Analyze business or financial data.
+Advise others on business or operational matters.
+Prepare research reports.
+Analyze jobs using observation, survey, or interview techniques.
+Conduct scientific research of organizational behavior or processes.
+Develop procedures to evaluate organizational activities.
+Develop training materials.
+Train personnel in organizational or compliance procedures.
+Discuss business strategies, practices, or policies with managers.
+Develop business or financial information systems.
+Edit documents.
+Edit written materials.
+
+=== Section : Work Context ===
+E-Mail — 100% responded “Every day.”
+Telephone Conversations — 89% responded “Every day.”
+Face-to-Face Discussions with Individuals and Within Teams — 74% responded “Every day.”
+Determine Tasks, Priorities and Goals — 50% responded “A lot of freedom.”
+Work With or Contribute to a Work Group or Team — 50% responded “Extremely important.”
+Indoors, Environmentally Controlled — 63% responded “Every day.”
+Contact With Others — 45% responded “Contact with others most of the time.”
+Spend Time Sitting — 52% responded “More than half the time.”
+Freedom to Make Decisions — 38% responded “A lot of freedom.”
+Coordinate or Lead Others in Accomplishing Work Activities — 47% responded “Very important.”
+Impact of Decisions on Co-workers or Company Results — 48% responded “Important results.”
+Importance of Being Exact or Accurate — 52% responded “Very important.”
+Time Pressure — 62% responded “Once a week or more but not every day.”
+Written Letters and Memos — 67% responded “Once a week or more but not every day.”
+Frequency of Decision Making — 40% responded “Once a month or more but not every week.”
+Deal With External Customers or the Public in General — 33% responded “Extremely important.”
+Work Outcomes and Results of Other Workers — 39% responded “Very high responsibility.”
+Level of Competition — 45% responded “Highly competitive.”
+Duration of Typical Work Week — 52% responded “40 hours.”
+
+=== Section : Job Zone ===
+Title
+Job Zone Four: Considerable Preparation Needed
+Education
+Most of these occupations require a four-year bachelor's degree, but some do not.
+Related Experience
+A considerable amount of work-related skill, knowledge, or experience is needed for these occupations. For example, an accountant must complete four years of college and work for several years in accounting to be considered qualified.
+Job Training
+Employees in these occupations usually need several years of work-related experience, on-the-job training, and/or vocational training.
+Job Zone Examples
+Many of these occupations involve coordinating, supervising, managing, or training others. Examples include real estate brokers, sales managers, database administrators, graphic designers, conservation scientists, art directors, and cost estimators.
+SVP Range
+(7.0 to < 8.0)
+
+=== Section : Training & Credentials ===
+State training
+Local training
+Certifications
+Find certifications nationwide
+State licenses
+
+=== Section : Apprenticeship Opportunities ===
+Example apprenticeship titles for this occupation:
+Business Analyst
+Government Policy Advisor
+Health Information Management Business Analyst
+Health Information Management Data Analyst
+Management Systems Auditor
+Program Analyst
+Specific title(s) listed above are vetted by industry and approved by the U.S. Department of Labor for use in a Registered Apprenticeship Program.
+
+=== Section : Software Skills ===
+Access software — Citrix cloud computing software
+Accounting software — Fund accounting software; Sage 50 Accounting; Tax software
+Analytical or scientific software — IBM SPSS Statistics Hot Technology ; Minitab; SAS Hot Technology ; The MathWorks MATLAB Hot Technology ; 1 more
+Application server software — GitHub Hot Technology ; Oracle WebLogic Server; Red Hat WildFly
+Backup or archival software — Veritas NetBackup
+Business intelligence and data analysis software — Alteryx software Hot Technology ; Apache Spark Hot Technology ; Microsoft Power BI ; Tableau ; 4 more
+Cloud-based data access and sharing software — Dropbox; Google Drive
+Cloud-based management software — IBM WebSphere; Splunk Enterprise Hot Technology
+Clustering software — VMware
+Communications server software — IBM Domino
+Configuration management software — Chef Hot Technology ; Perforce Helix software; Puppet Hot Technology
+Content workflow software — Atlassian JIRA
+Customer relationship management CRM software — Blackbaud The Raiser's Edge; Oracle Eloqua; Salesforce software
+Data base management system software — Apache Hive Hot Technology ; Elasticsearch Hot Technology ; MongoDB Hot Technology ; Oracle PL/SQL Hot Technology ; 7 more
+Data base reporting software — Information Builders WebFOCUS; Microsoft SQL Server Reporting Services SSRS Hot Technology ; SAP Crystal Reports
+Data base user interface and query software — Airtable; Blackboard software; MySQL Hot Technology ; Transact-SQL Hot Technology ; 10 more
+Data mining software — Google Analytics Hot Technology
+Desktop communications software — Eko; Skype
+Desktop publishing software — Adobe InDesign Hot Technology ; Microsoft Publisher
+Development environment software — Apache Kafka Hot Technology ; Apache Maven Hot Technology ; Go Hot Technology ; Microsoft PowerShell Hot Technology ; 13 more
+Document management software — Adobe Acrobat Hot Technology ; Microsoft SharePoint
+Electronic mail software — IBM Notes; MicroFocus GroupWise; Microsoft Exchange; Microsoft Outlook Hot Technology
+Enterprise application integration software — Atlassian Bamboo; Extensible markup language XML Hot Technology ; IBM InfoSphere DataStage; Microsoft SQL Server Integration Services SSIS Hot Technology
+Enterprise resource planning ERP software — Microsoft Dynamics; NetSuite ERP; Oracle Hyperion; SAP software Hot Technology ; 10 more
+Enterprise system management software — IBM Power Systems software
+Expert system software — Ansible software Hot Technology
+File versioning software — Apache Subversion SVN Hot Technology ; Git Hot Technology
+Financial analysis software — Delphi Technology; Oracle E-Business Suite Financials
+Geographic information system — ESRI ArcGIS software Hot Technology ; Geographic information system GIS software
+Graphical user interface development software — Salesforce Visualforce
+Graphics or photo imaging software — SmugMug Flickr; Trimble SketchUp Pro Hot Technology
+Human resources software — ADP Workforce Now; Ceridian Dayforce enterprise HCM; Human resource management software HRMS; Oracle Taleo
+Industrial control software — Supervisory control and data acquisition SCADA software
+Information retrieval or search software — LexisNexis
+Internet browser software — Web browser software
+Medical software — Epic Systems Hot Technology ; Medical condition coding software; Medical procedure coding software; MEDITECH software Hot Technology ; 1 more
+Metadata management software — Quest Erwin Data Modeler
+Network conferencing software — Slido interaction software
+Network monitoring software — Nagios; Wireshark
+Network security and virtual private network VPN equipment software — Virtual private networking VPN software
+Object or component oriented development software — C# Hot Technology ; jQuery Hot Technology ; Scala Hot Technology ; Swift Hot Technology ; 9 more
+Object oriented data base management software — Hibernate ORM Hot Technology ; PostgreSQL Hot Technology
+Office suite software — Microsoft Office software
+Operating system software — Apple macOS Hot Technology ; Bash Hot Technology ; Red Hat Enterprise Linux Hot Technology ; Shell script Hot Technology ; 8 more
+Portal server software — Apache HTTP Server
+Presentation software — Google Slides; Mentimeter; Microsoft PowerPoint
+Process mapping and design software — Microsoft Visio
+Program testing software — Hewlett Packard LoadRunner; JUnit Hot Technology ; Selenium Hot Technology
+Project management software — Atlassian Confluence Hot Technology ; Microsoft Team Foundation Server Hot Technology ; Microsoft Teams Hot Technology ; Oracle Primavera Enterprise Project Portfolio Management Hot Technology ; 1 more
+Requirements analysis and system architecture software — IBM Rational RequisitePro; Unified modeling language UML
+Sales and marketing software — Marketo Marketing Automation Hot Technology
+Spreadsheet software — Microsoft Excel
+Transaction security and virus protection software — McAfee; NortonLifeLock cybersecurity software
+Transaction server software — Customer information control system CICS
+Video conferencing software — Cisco Webex Hot Technology ; Google Meet; LogMeIn GoToMeeting
+Video creation and editing software — Screencastify
+Web page creation and editing software — Adobe Dreamweaver; LinkedIn
+Web platform development software — Apache Tomcat Hot Technology ; Google Angular Hot Technology ; Microsoft ASP.NET Hot Technology ; Spring Framework Hot Technology ; 18 more
+Word processing software — 3M Post-it App; Google Docs Hot Technology ; Microsoft OneNote; Microsoft Word Hot Technology
+
+=== Section : Essential Skills ===
+Active Listening — Giving full attention to what other people are saying, taking time to understand the points being made, asking questions as appropriate, and not interrupting at inappropriate times.
+Critical Thinking — Using logic and reasoning to identify the strengths and weaknesses of alternative solutions, conclusions, or approaches to problems.
+Reading Comprehension — Understanding written sentences and paragraphs in work-related documents.
+Speaking — Talking to others to convey information effectively.
+Writing — Communicating effectively in writing as appropriate for the needs of the audience.
+Monitoring — Monitoring/Assessing performance of yourself, other individuals, or organizations to make improvements or take corrective action.
+Active Learning — Understanding the implications of new information for both current and future problem-solving and decision-making.
+Learning Strategies — Selecting and using training/instructional methods and procedures appropriate for the situation when learning or teaching new things.
+Mathematics — Using mathematics to solve problems.
+
+=== Section : Transferable Skills ===
+Complex Problem Solving — Identifying complex problems and reviewing related information to develop and evaluate options and implement solutions.
+Judgment and Decision Making — Considering the relative costs and benefits of potential actions to choose the most appropriate one.
+Coordination — Adjusting actions in relation to others' actions.
+Social Perceptiveness — Being aware of others' reactions and understanding why they react as they do.
+Systems Evaluation — Identifying measures or indicators of system performance and the actions needed to improve or correct performance, relative to the goals of the system.
+Systems Analysis — Determining how a system should work and how changes in conditions, operations, and the environment will affect outcomes.
+Persuasion — Persuading others to change their minds or behavior.
+Instructing — Teaching others how to do something.
+Service Orientation — Actively looking for ways to help people.
+Time Management — Managing one's own time and the time of others.
+Negotiation — Bringing others together and trying to reconcile differences.
+Management of Personnel Resources — Motivating, developing, and directing people as they work, identifying the best people for the job.
+Operations Analysis — Analyzing needs and product requirements to create a design.
+
+=== Section : Knowledge ===
+English Language — Knowledge of the structure and content of the English language including the meaning and spelling of words, and rules of composition and grammar.
+Administration and Management — Knowledge of business and management principles involved in strategic planning, resource allocation, human resources modeling, leadership technique, production methods, and coordination of people and resources.
+Customer and Personal Service — Knowledge of principles and processes for providing customer and personal services. This includes customer needs assessment, meeting quality standards for services, and evaluation of customer satisfaction.
+Mathematics — Knowledge of arithmetic, algebra, geometry, calculus, statistics, and their applications.
+Education and Training — Knowledge of principles and methods for curriculum and training design, teaching and instruction for individuals and groups, and the measurement of training effects.
+Computers and Electronics — Knowledge of circuit boards, processors, chips, electronic equipment, and computer hardware and software, including applications and programming.
+Economics and Accounting — Knowledge of economic and accounting principles and practices, the financial markets, banking, and the analysis and reporting of financial data.
+Law and Government — Knowledge of laws, legal codes, court procedures, precedents, government regulations, executive orders, agency rules, and the democratic political process.
+Personnel and Human Resources — Knowledge of principles and procedures for personnel recruitment, selection, training, compensation and benefits, labor relations and negotiation, and personnel information systems.
+Sales and Marketing — Knowledge of principles and methods for showing, promoting, and selling products or services. This includes marketing strategy and tactics, product demonstration, sales techniques, and sales control systems.
+Psychology — Knowledge of human behavior and performance; individual differences in ability, personality, and interests; learning and motivation; psychological research methods; and the assessment and treatment of behavioral and affective disorders.
+Communications and Media — Knowledge of media production, communication, and dissemination techniques and methods. This includes alternative ways to inform and entertain via written, oral, and visual media.
+Sociology and Anthropology — Knowledge of group behavior and dynamics, societal trends and influences, human migrations, ethnicity, cultures, and their history and origins.
+
+=== Section : Education ===
+How much education does a new hire need to perform a job in this occupation? Respondents said:
+57% responded: Bachelor’s degree required
+24% responded: Master’s degree required
+10% responded: Some college, no degree required
+
+=== Section : Abilities ===
+Oral Comprehension — The ability to listen to and understand information and ideas presented through spoken words and sentences.
+Oral Expression — The ability to communicate information and ideas in speaking so others will understand.
+Problem Sensitivity — The ability to tell when something is wrong or is likely to go wrong. It does not involve solving the problem, only recognizing that there is a problem.
+Written Comprehension — The ability to read and understand information and ideas presented in writing.
+Deductive Reasoning — The ability to apply general rules to specific problems to produce answers that make sense.
+Inductive Reasoning — The ability to combine pieces of information to form general rules or conclusions (includes finding a relationship among seemingly unrelated events).
+Written Expression — The ability to communicate information and ideas in writing so others will understand.
+Speech Clarity — The ability to speak clearly so others can understand you.
+Speech Recognition — The ability to identify and understand the speech of another person.
+Fluency of Ideas — The ability to come up with a number of ideas about a topic (the number of ideas is important, not their quality, correctness, or creativity).
+Information Ordering — The ability to arrange things or actions in a certain order or pattern according to a specific rule or set of rules (e.g., patterns of numbers, letters, words, pictures, mathematical operations).
+Near Vision — The ability to see details at close range (within a few feet of the observer).
+Category Flexibility — The ability to generate or use different sets of rules for combining or grouping things in different ways.
+Originality — The ability to come up with unusual or clever ideas about a given topic or situation, or to develop creative ways to solve a problem.
+Flexibility of Closure — The ability to identify or detect a known pattern (a figure, object, word, or sound) that is hidden in other distracting material.
+Mathematical Reasoning — The ability to choose the right mathematical methods or formulas to solve a problem.
+Selective Attention — The ability to concentrate on a task over a period of time without being distracted.
+
+=== Section : Interests ===
+Conventional — Work involves following procedures and regulations to organize information or data, typically in a business setting. Conventional occupations are often associated with office work, accounting, mathematics/statistics, information technology, finance, or human resources. Office Work — Work involves clerical and administrative tasks for an organization such as answering phones, bookkeeping, updating records, scheduling appointments or meetings, and editing of documents and files. Related occupations
+Office Work — Work involves clerical and administrative tasks for an organization such as answering phones, bookkeeping, updating records, scheduling appointments or meetings, and editing of documents and files.
+Investigative — Work involves studying and researching non-living objects, living organisms, disease or other forms of impairment, or human behavior. Investigative occupations are often associated with physical, life, medical, or social sciences, and can be found in the fields of humanities, mathematics/statistics, information technology, or health care service.
+Enterprising — Work involves managing, negotiating, marketing, or selling, typically in a business setting, or leading or advising people in political and legal situations. Enterprising occupations are often associated with business initiatives, sales, marketing/advertising, finance, management/administration, professional advising, public speaking, politics, or law. Management/Administration — Work involves planning, directing, or coordinating the daily operations of an organization, and overseeing personnel, business, or administrative services. Related occupations Business Initiatives — Work involves creating strategic plans or taking actions to expand an organization's business or market share. Related occupations
+Management/Administration — Work involves planning, directing, or coordinating the daily operations of an organization, and overseeing personnel, business, or administrative services.
+Business Initiatives — Work involves creating strategic plans or taking actions to expand an organization's business or market share.
+
+=== Section : Work Styles ===
+Initiative — A tendency to be proactive and take on extra responsibilities and tasks that may fall outside of one's required work role.
+Innovation — A tendency to be inventive, to be imaginative, and to adopt new perspectives on ways to accomplish work.
+Adaptability — A tendency to be open to and comfortable with change, new experiences, or ideas at work.
+Achievement Orientation — A tendency to establish and maintain personally challenging work-related goals, set high work-related standards, and exert high effort toward meeting those goals and standards.
+Intellectual Curiosity — A tendency to seek out and acquire new work-related knowledge and obtain a deep understanding of work-related subjects.
+Integrity — A tendency to be honest and ethical at work.
+Attention to Detail — A tendency to be detail-oriented, organized, and thorough in completing work.
+Dependability — A tendency to be reliable, responsible, and consistent in meeting work-related obligations.
+
+=== Section : Wages & Employment Trends ===
+Median wages (2025)
+$48.97 hourly, $101,860 annual
+State wages
+Local wages
+Employment (2025)
+1,077,100 employees
+Projected growth (2025-2035)
+Much faster than average (7% or higher)
+Projected job openings (2025-2035)
+94,100
+State trends
+Top industries (2025)
+Professional, Scientific, and Technical Services Government
+Source: Bureau of Labor Statistics 2025 wage data external site and 2025-2035 employment projections external site . “Projected growth” represents the estimated change in total employment over the projections period (2025-2035). “Projected job openings” represent openings due to growth and replacement.
+
+=== Section : Job Openings on the Web ===
+State job openings
+Local job openings
+
+=== Section : Related Occupations ===
+15-2051.01 Business Intelligence Analysts Bright Outlook
+11-1011.00 Chief Executives
+15-1211.00 Computer Systems Analysts Bright Outlook
+15-2051.00 Data Scientists Bright Outlook
+15-1299.03 Document Management Specialists Bright Outlook
+19-3032.00 Industrial-Organizational Psychologists Bright Outlook
+15-1299.09 Information Technology Project Managers Bright Outlook
+15-2031.00 Operations Research Analysts Bright Outlook
+13-1082.00 Project Management Specialists Bright Outlook
+11-3131.00 Training and Development Managers Bright Outlook
+
+=== Section : Professional Associations ===
+Disclaimer: Sources are listed to provide additional information on related jobs, specialties, and/or industries. Links to non-DOL Internet sites are provided for your convenience and do not constitute an endorsement.
+O*NET Ally
+Actively assisted with the O*NET data collection, helping to identify occupational experts who can be surveyed about their work in the occupation.
+View the list of Allies
+American Society for Public Administration external site
+Association of Professional Business and Management Analysts external site
+Institute of Management Consultants USA external site
+Academy of Management external site
+AICPA and CIMA external site
+Association for Public Policy Analysis and Management external site
+Management Consulting Institute external site
+Society for Human Resource Management external site
+International Institute of Business Analysis external site
+Institute of Management Accountants external site
+International Association of Law Enforcement Planners external site
+Project Management Institute external site
+Loading...

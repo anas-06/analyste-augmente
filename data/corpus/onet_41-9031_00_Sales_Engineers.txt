@@ -1,0 +1,295 @@
+Titre : Sales Engineers
+Code O*NET-SOC : 41-9031.00
+Source : https://www.onetonline.org/link/summary/41-9031.00
+Correspond aux Job Title du dataset : Sales Engineer, Solutions Engineer
+Licence : O*NET OnLine, U.S. Department of Labor, Employment and Training Administration, CC BY 4.0 (https://www.onetcenter.org/license_db.html). Converti en texte ; menus et liens de navigation retirés.
+
+=== Section : Summary ===
+Sell business goods or services, the selling of which requires a technical background equivalent to a baccalaureate degree in engineering.
+Sample of reported job titles: Business Development Engineer, Inside Sales Engineer, Product Sales Engineer, Sales Applications Engineer, Sales Engineer, Technical Marketing Engineer, Technical Sales Engineer
+
+=== Section : Tasks ===
+Develop, present, or respond to proposals for specific customer requirements, including request for proposal responses and industry-specific solutions.
+Collaborate with sales teams to understand customer requirements, to promote the sale of company products, and to provide sales support.
+Create sales or service contracts for products or services.
+Visit prospective buyers at commercial, industrial, or other establishments to show samples or catalogs, and to inform them about product pricing, availability, and advantages.
+Keep informed on industry news and trends, products, services, competitors, relevant information about legacy, existing, and emerging technologies, and the latest product-line developments.
+Identify resale opportunities and support them to achieve sales plans.
+Confer with customers and engineers to assess equipment needs and to determine system requirements.
+Plan and modify product configurations to meet customer needs.
+Prepare and deliver technical presentations that explain products or services to customers and prospective customers.
+Recommend improved materials or machinery to customers, documenting how such changes will lower costs or increase production.
+Maintain sales forecasting reports.
+Document account activities, generate reports, and keep records of business transactions with customers and suppliers.
+Research and identify potential customers for products or services.
+Secure and renew orders and arrange delivery.
+Develop sales plans to introduce products in new markets.
+Attend trade shows and seminars to promote products or to learn about industry developments.
+Attend company training seminars to become familiar with product lines.
+Arrange for demonstrations or trial installations of equipment.
+Train team members in the customer applications of technologies.
+Sell products requiring extensive technical expertise and support for installation and use, such as material handling equipment, numerical-control machinery, or computer systems.
+Provide information needed for the development of custom-made machinery.
+Provide technical and non-technical support and services to clients or other staff members regarding the use, operation, and maintenance of equipment.
+Diagnose problems with installed equipment.
+Write technical documentation for products.
+Report to supervisors about prospective firms' credit ratings.
+
+=== Section : Work Activities ===
+Communicating with People Outside the Organization — Communicating with people outside the organization, representing the organization to customers, the public, government, and other external sources. This information can be exchanged in person, in writing, or by telephone or e-mail.
+Getting Information — Observing, receiving, and otherwise obtaining information from all relevant sources.
+Selling or Influencing Others — Convincing others to buy merchandise/goods or to otherwise change their minds or actions.
+Identifying Objects, Actions, and Events — Identifying information by categorizing, estimating, recognizing differences or similarities, and detecting changes in circumstances or events.
+Working with Computers — Using computers and computer systems (including hardware and software) to program, write software, set up functions, enter data, or process information.
+Estimating the Quantifiable Characteristics of Products, Events, or Information — Estimating sizes, distances, and quantities; or determining time, costs, resources, or materials needed to perform a work activity.
+Establishing and Maintaining Interpersonal Relationships — Developing constructive and cooperative working relationships with others, and maintaining them over time.
+Communicating with Supervisors, Peers, or Subordinates — Providing information to supervisors, co-workers, and subordinates by telephone, in written form, e-mail, or in person.
+Thinking Creatively — Developing, designing, or creating new applications, ideas, relationships, systems, or products, including artistic contributions.
+Updating and Using Relevant Knowledge — Keeping up-to-date technically and applying new knowledge to your job.
+Making Decisions and Solving Problems — Analyzing information and evaluating results to choose the best solution and solve problems.
+Evaluating Information to Determine Compliance with Standards — Using relevant information and individual judgment to determine whether events or processes comply with laws, regulations, or standards.
+Organizing, Planning, and Prioritizing Work — Developing specific goals and plans to prioritize, organize, and accomplish your work.
+Analyzing Data or Information — Identifying the underlying principles, reasons, or facts of information by breaking down information or data into separate parts.
+Providing Consultation and Advice to Others — Providing guidance and expert advice to management or other groups on technical, systems-, or process-related topics.
+Interpreting the Meaning of Information for Others — Translating or explaining what information means and how it can be used.
+Processing Information — Compiling, coding, categorizing, calculating, tabulating, auditing, or verifying information or data.
+Training and Teaching Others — Identifying the educational needs of others, developing formal educational or training programs or classes, and teaching or instructing others.
+Documenting/Recording Information — Entering, transcribing, recording, storing, or maintaining information in written or electronic/magnetic form.
+Developing Objectives and Strategies — Establishing long-range objectives and specifying the strategies and actions to achieve them.
+Judging the Qualities of Objects, Services, or People — Assessing the value, importance, or quality of things or people.
+Resolving Conflicts and Negotiating with Others — Handling complaints, settling disputes, and resolving grievances and conflicts, or otherwise negotiating with others.
+
+=== Section : Detailed Work Activities ===
+Sell products or services.
+Develop proposals for current or prospective customers.
+Share sales-related or market information with colleagues.
+Prepare sales or other contracts.
+Contact current or potential customers to promote products or services.
+Demonstrate products to consumers.
+Identify potential customers.
+Monitor market conditions or trends.
+Discuss design or technical features of products or services with technical personnel.
+Gather customer or product information to determine customer needs.
+Deliver promotional presentations to current or prospective customers.
+Develop content for sales presentations or other materials.
+Explain technical product or service information to customers.
+Implement design or process improvements.
+Explain financial information to customers.
+Maintain records of sales or other business transactions.
+Prepare financial documents, reports, or budgets.
+Recommend products or services to customers.
+Arrange delivery of goods or services.
+Develop marketing plans or strategies.
+Attend events to develop professional knowledge.
+Advise customers on the use of products or services.
+Troubleshoot equipment or systems operation problems.
+Prepare technical or operational reports.
+Train sales personnel.
+
+=== Section : Work Context ===
+E-Mail — 100% responded “Every day.”
+Telephone Conversations — 87% responded “Every day.”
+Indoors, Environmentally Controlled — 87% responded “Every day.”
+Contact With Others — 60% responded “Constant contact with others.”
+Deal With External Customers or the Public in General — 60% responded “Extremely important.”
+Frequency of Decision Making — 68% responded “Every day.”
+Face-to-Face Discussions with Individuals and Within Teams — 56% responded “Every day.”
+Freedom to Make Decisions — 65% responded “A lot of freedom.”
+Impact of Decisions on Co-workers or Company Results — 66% responded “Very important results.”
+Determine Tasks, Priorities and Goals — 52% responded “Some freedom.”
+Work With or Contribute to a Work Group or Team — 45% responded “Extremely important.”
+Duration of Typical Work Week — 55% responded “More than 40 hours.”
+Time Pressure — 55% responded “Once a week or more but not every day.”
+Coordinate or Lead Others in Accomplishing Work Activities — 54% responded “Extremely important.”
+Importance of Being Exact or Accurate — 35% responded “Very important.”
+Level of Competition — 39% responded “Moderately competitive.”
+Spend Time Sitting — 47% responded “About half the time.”
+Work Outcomes and Results of Other Workers — 28% responded “High responsibility.”
+
+=== Section : Job Zone ===
+Title
+Job Zone Four: Considerable Preparation Needed
+Education
+Most of these occupations require a four-year bachelor's degree, but some do not.
+Related Experience
+A considerable amount of work-related skill, knowledge, or experience is needed for these occupations. For example, an accountant must complete four years of college and work for several years in accounting to be considered qualified.
+Job Training
+Employees in these occupations usually need several years of work-related experience, on-the-job training, and/or vocational training.
+Job Zone Examples
+Many of these occupations involve coordinating, supervising, managing, or training others. Examples include real estate brokers, sales managers, database administrators, graphic designers, conservation scientists, art directors, and cost estimators.
+SVP Range
+(7.0 to < 8.0)
+
+=== Section : Training & Credentials ===
+State training
+Local training
+Certifications
+Find certifications nationwide
+
+=== Section : Software Skills ===
+Access software — Citrix cloud computing software
+Administration software — Cisco Systems CiscoWorks
+Application server software — Docker Hot Technology ; Kubernetes Hot Technology
+Authentication server software — Single sign-on SSO
+Business intelligence and data analysis software — IBM Cognos Business Intelligence; IBM Cognos Impromptu; MapReduce big data software; MicroStrategy
+Calendar and scheduling software — Scheduling software
+Cloud-based data access and sharing software — Platform as a service PaaS; Software as a service SaaS
+Cloud-based management software — Google Cloud software; Splunk Enterprise Hot Technology
+Communications server software — IBM Domino
+Computer aided design CAD software — Autodesk AutoCAD Hot Technology ; Dassault Systemes SolidWorks Hot Technology
+Content workflow software — Atlassian JIRA Hot Technology
+Customer relationship management CRM software — Microsoft Dynamics; Salesforce software
+Data base management system software — Apache Cassandra Hot Technology ; Apache Hadoop Hot Technology ; Apache Pig; Teradata Database Hot Technology ; 1 more
+Data base reporting software — SAP BusinessObjects Crystal Reports
+Data base user interface and query software — Amazon Web Services AWS software ; IBM DB2 Hot Technology ; Microsoft SQL Server Hot Technology ; Oracle Database Hot Technology ; 4 more
+Development environment software — C Hot Technology ; Microsoft Azure software ; Ruby Hot Technology
+Document management software — Microsoft SharePoint Hot Technology
+Electronic mail software — Microsoft Exchange; Microsoft Outlook Hot Technology
+Enterprise application integration software — Enterprise application integration EAI software; Extensible markup language XML Hot Technology
+Enterprise resource planning ERP software — Hyperion Solutions Hyperion System 9 Bi+; Oracle PeopleSoft Hot Technology ; SAP Business Objects; SAP software Hot Technology ; 5 more
+Expert system software — Ansible software Hot Technology
+Financial analysis software — Sales analysis software
+Graphics or photo imaging software — Graphics software
+Internet browser software — Web browser software
+Internet directory services software — Microsoft Active Directory Hot Technology ; Network directory services software
+Internet protocol IP multimedia subsystem software — Voice over internet protocol VoIP system software
+Network monitoring software — Wireshark
+Network security and virtual private network VPN equipment software — Firewall software; Virtual private networking VPN software
+Network security or virtual private network VPN management software — Cisco Systems VPN Client
+Object or component oriented development software — C++ Hot Technology ; Oracle Java Hot Technology ; Perl Hot Technology ; R Hot Technology ; 1 more
+Office suite software — Google Workspace software Hot Technology ; Microsoft Office software
+Operating system software — Apple iOS Hot Technology ; Microsoft Windows Server Hot Technology ; Shell script Hot Technology ; UNIX Hot Technology ; 3 more
+Presentation software — Microsoft PowerPoint ; WebEx Sales Center
+Process mapping and design software — Microsoft Visio Hot Technology
+Project management software — Microsoft Project Hot Technology ; Microsoft Teams Hot Technology
+Spreadsheet software — Microsoft Excel
+Switch or router software — Border Gateway Protocol BGP Hot Technology
+Transaction security and virus protection software — McAfee; NortonLifeLock cybersecurity software
+Video conferencing software — Microsoft Office Live Meeting
+Web platform development software — Extensible hypertext markup language XHTML; JavaScript Hot Technology ; PHP Hot Technology ; React Hot Technology ; 4 more
+Word processing software — Microsoft Word Hot Technology
+
+=== Section : Essential Skills ===
+Speaking — Talking to others to convey information effectively.
+Active Listening — Giving full attention to what other people are saying, taking time to understand the points being made, asking questions as appropriate, and not interrupting at inappropriate times.
+Critical Thinking — Using logic and reasoning to identify the strengths and weaknesses of alternative solutions, conclusions, or approaches to problems.
+Reading Comprehension — Understanding written sentences and paragraphs in work-related documents.
+Active Learning — Understanding the implications of new information for both current and future problem-solving and decision-making.
+Writing — Communicating effectively in writing as appropriate for the needs of the audience.
+Learning Strategies — Selecting and using training/instructional methods and procedures appropriate for the situation when learning or teaching new things.
+Mathematics — Using mathematics to solve problems.
+
+=== Section : Transferable Skills ===
+Persuasion — Persuading others to change their minds or behavior.
+Judgment and Decision Making — Considering the relative costs and benefits of potential actions to choose the most appropriate one.
+Social Perceptiveness — Being aware of others' reactions and understanding why they react as they do.
+Complex Problem Solving — Identifying complex problems and reviewing related information to develop and evaluate options and implement solutions.
+Negotiation — Bringing others together and trying to reconcile differences.
+Service Orientation — Actively looking for ways to help people.
+Systems Analysis — Determining how a system should work and how changes in conditions, operations, and the environment will affect outcomes.
+Systems Evaluation — Identifying measures or indicators of system performance and the actions needed to improve or correct performance, relative to the goals of the system.
+Time Management — Managing one's own time and the time of others.
+Coordination — Adjusting actions in relation to others' actions.
+Instructing — Teaching others how to do something.
+
+=== Section : Knowledge ===
+Customer and Personal Service — Knowledge of principles and processes for providing customer and personal services. This includes customer needs assessment, meeting quality standards for services, and evaluation of customer satisfaction.
+Sales and Marketing — Knowledge of principles and methods for showing, promoting, and selling products or services. This includes marketing strategy and tactics, product demonstration, sales techniques, and sales control systems.
+Engineering and Technology — Knowledge of the practical application of engineering science and technology. This includes applying principles, techniques, procedures, and equipment to the design and production of various goods and services.
+English Language — Knowledge of the structure and content of the English language including the meaning and spelling of words, and rules of composition and grammar.
+Mathematics — Knowledge of arithmetic, algebra, geometry, calculus, statistics, and their applications.
+Administration and Management — Knowledge of business and management principles involved in strategic planning, resource allocation, human resources modeling, leadership technique, production methods, and coordination of people and resources.
+Design — Knowledge of design techniques, tools, and principles involved in production of precision technical plans, blueprints, drawings, and models.
+Administrative — Knowledge of administrative and office procedures and systems such as word processing, managing files and records, stenography and transcription, designing forms, and workplace terminology.
+Mechanical — Knowledge of machines and tools, including their designs, uses, repair, and maintenance.
+
+=== Section : Education ===
+How much education does a new hire need to perform a job in this occupation? Respondents said:
+57% responded: Bachelor’s degree required
+
+=== Section : Abilities ===
+Oral Expression — The ability to communicate information and ideas in speaking so others will understand.
+Speech Clarity — The ability to speak clearly so others can understand you.
+Deductive Reasoning — The ability to apply general rules to specific problems to produce answers that make sense.
+Inductive Reasoning — The ability to combine pieces of information to form general rules or conclusions (includes finding a relationship among seemingly unrelated events).
+Oral Comprehension — The ability to listen to and understand information and ideas presented through spoken words and sentences.
+Speech Recognition — The ability to identify and understand the speech of another person.
+Written Comprehension — The ability to read and understand information and ideas presented in writing.
+Written Expression — The ability to communicate information and ideas in writing so others will understand.
+Information Ordering — The ability to arrange things or actions in a certain order or pattern according to a specific rule or set of rules (e.g., patterns of numbers, letters, words, pictures, mathematical operations).
+Problem Sensitivity — The ability to tell when something is wrong or is likely to go wrong. It does not involve solving the problem, only recognizing that there is a problem.
+Category Flexibility — The ability to generate or use different sets of rules for combining or grouping things in different ways.
+Fluency of Ideas — The ability to come up with a number of ideas about a topic (the number of ideas is important, not their quality, correctness, or creativity).
+Near Vision — The ability to see details at close range (within a few feet of the observer).
+Originality — The ability to come up with unusual or clever ideas about a given topic or situation, or to develop creative ways to solve a problem.
+Number Facility — The ability to add, subtract, multiply, or divide quickly and correctly.
+Mathematical Reasoning — The ability to choose the right mathematical methods or formulas to solve a problem.
+Memorization — The ability to remember information such as words, numbers, pictures, and procedures.
+Speed of Closure — The ability to quickly make sense of, combine, and organize information into meaningful patterns.
+
+=== Section : Interests ===
+Enterprising — Work involves managing, negotiating, marketing, or selling, typically in a business setting, or leading or advising people in political and legal situations. Enterprising occupations are often associated with business initiatives, sales, marketing/advertising, finance, management/administration, professional advising, public speaking, politics, or law. Sales — Work involves selling goods or services. Related occupations Business Initiatives — Work involves creating strategic plans or taking actions to expand an organization's business or market share. Related occupations Public Speaking — Work involves speaking before an audience to educate, entertain, or influence the listeners. Related occupations
+Sales — Work involves selling goods or services.
+Business Initiatives — Work involves creating strategic plans or taking actions to expand an organization's business or market share.
+Public Speaking — Work involves speaking before an audience to educate, entertain, or influence the listeners.
+Conventional — Work involves following procedures and regulations to organize information or data, typically in a business setting. Conventional occupations are often associated with office work, accounting, mathematics/statistics, information technology, finance, or human resources.
+
+=== Section : Work Styles ===
+Initiative — A tendency to be proactive and take on extra responsibilities and tasks that may fall outside of one's required work role.
+Self-Confidence — A tendency to believe in one's work-related capabilities and ability to control one's work-related outcomes.
+Perseverance — A tendency to exhibit determination and resolve to perform or complete tasks in the face of difficult circumstances or obstacles at work.
+Innovation — A tendency to be inventive, to be imaginative, and to adopt new perspectives on ways to accomplish work.
+Adaptability — A tendency to be open to and comfortable with change, new experiences, or ideas at work.
+Social Orientation — A tendency to seek out, enjoy, and be energized by social interaction at work.
+Achievement Orientation — A tendency to establish and maintain personally challenging work-related goals, set high work-related standards, and exert high effort toward meeting those goals and standards.
+Intellectual Curiosity — A tendency to seek out and acquire new work-related knowledge and obtain a deep understanding of work-related subjects.
+Dependability — A tendency to be reliable, responsible, and consistent in meeting work-related obligations.
+
+=== Section : Wages & Employment Trends ===
+Median wages (2025)
+$60.05 hourly, $124,900 annual
+State wages
+Local wages
+Employment (2025)
+51,600 employees
+Projected growth (2025-2035)
+Average (3% to 4%)
+Projected job openings (2025-2035)
+3,800
+State trends
+Top industries (2025)
+Wholesale Trade Professional, Scientific, and Technical Services
+Source: Bureau of Labor Statistics 2025 wage data external site and 2025-2035 employment projections external site . “Projected growth” represents the estimated change in total employment over the projections period (2025-2035). “Projected job openings” represent openings due to growth and replacement.
+
+=== Section : Job Openings on the Web ===
+State job openings
+Local job openings
+
+=== Section : Related Occupations ===
+11-9041.00 Architectural and Engineering Managers Bright Outlook
+15-1211.00 Computer Systems Analysts Bright Outlook
+17-2072.00 Electronics Engineers, Except Computer
+17-2112.00 Industrial Engineers Bright Outlook
+13-1081.01 Logistics Engineers Bright Outlook
+17-2112.03 Manufacturing Engineers Bright Outlook
+41-3091.00 Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel Bright Outlook
+41-4012.00 Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products Bright Outlook
+41-4011.00 Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products
+41-4011.07 Solar Sales Representatives and Assessors
+
+=== Section : Professional Associations ===
+Disclaimer: Sources are listed to provide additional information on related jobs, specialties, and/or industries. Links to non-DOL Internet sites are provided for your convenience and do not constitute an endorsement.
+O*NET Ally
+Actively assisted with the O*NET data collection, helping to identify occupational experts who can be surveyed about their work in the occupation.
+View the list of Allies
+AHS International external site
+American Society of Mechanical Engineers external site
+Association for High Technology Distribution external site
+Institute of Electrical and Electronics Engineers external site
+Manufacturers' Agents National Association external site
+SAE International external site
+Society of Cable Telecommunications Engineers external site
+TAPPI external site
+International Society of Automation external site
+Manufacturers' Representatives Educational Research Foundation external site
+Loading...

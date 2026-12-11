@@ -1,0 +1,311 @@
+Titre : Web and Digital Interface Designers
+Code O*NET-SOC : 15-1255.00
+Source : https://www.onetonline.org/link/summary/15-1255.00
+Correspond aux Job Title du dataset : Ux Researcher, User Experience Researcher
+Licence : O*NET OnLine, U.S. Department of Labor, Employment and Training Administration, CC BY 4.0 (https://www.onetcenter.org/license_db.html). Converti en texte ; menus et liens de navigation retirés.
+
+=== Section : Summary ===
+Design digital user interfaces or websites. Develop and test layouts, interfaces, functionality, and navigation menus to ensure compatibility and usability across browsers or devices. May use web framework applications as well as client-side code and processes. May evaluate web design following web and accessibility standards, and may analyze web use metrics and optimize websites for marketability and search engine ranking. May design and test interfaces that facilitate the human-computer interaction and maximize the usability of digital devices, websites, and software with a focus on aesthetics and design. May create graphics used in websites and manage website content and links.
+Sample of reported job titles: UI Developer (User Interface Developer), UX Developer (User Experience Developer), UX Engineer (User Experience Engineer), Web Administration Coordinator (Web Admin Coordinator), Web Architect, Web Content Developer, Web Content Specialist, Web Design Specialist, Web Designer, Webmaster
+Also see: Video Game Designers
+
+=== Section : Tasks ===
+Identify problems uncovered by testing or customer feedback, and correct problems or refer problems to appropriate personnel for correction.
+Design, build, or maintain Web sites, using authoring or scripting languages, content creation tools, management tools, and digital media.
+Write supporting code for Web applications or Web sites.
+Perform Web site tests according to planned schedules, or after any Web site or product revision.
+Collaborate with web development professionals, such as front-end or back-end developers, to complete the full scope of Web development projects.
+Develop new visual design concepts and modify concepts based on stakeholder feedback.
+Maintain understanding of current Web technologies or programming practices through continuing education, reading, or participation in professional conferences, workshops, or groups.
+Respond to user email inquiries, or set up automated systems to send responses.
+Conduct user research to determine design requirements and analyze user feedback to improve design quality.
+Perform or direct Web site updates.
+Identify or maintain links to and from other Web sites and check links to ensure proper functioning.
+Direct and execute pre-production activities, such as creating moodboards or storyboards and establishing a project timeline.
+Communicate with network personnel or Web site hosting agencies to address hardware or software issues affecting Web sites.
+Research and apply innovative solutions for product design, visuals, and user experience to meet the needs of individual Web development projects.
+Develop and document style guidelines for Web site content.
+Select programming languages, design tools, or applications.
+Confer with management or development teams to prioritize needs, resolve conflicts, develop content criteria, or choose solutions.
+Write and edit technical documentation for digital interface products and designs, such as user manuals, testing protocols, and reports.
+Develop, validate, and document test routines and schedules to ensure that test cases mimic external interfaces and address all browser and device types.
+Develop Web site maps, application models, image templates, or page templates that meet project goals, user needs, or industry standards.
+Incorporate technical considerations into Web site design plans, such as budgets, equipment, performance requirements, or legal issues including accessibility and privacy.
+Research, document, rate, or select alternatives for Web architecture or technologies.
+Collaborate with management or users to develop e-commerce strategies and to integrate these strategies with Web sites.
+Create Web models or prototypes that include physical, interface, logical, or data models.
+Provide clear, detailed descriptions of Web site specifications, such as product features, activities, software, communication protocols, programming languages, and operating systems software and hardware.
+Document technical factors such as server load, bandwidth, database performance, and browser and device types.
+Develop or implement procedures for ongoing Web site revision.
+Register Web sites with search engines to increase Web site traffic.
+Create searchable indices for Web page content.
+Develop system interaction or sequence diagrams.
+Optimize webpages for search engine rankings.
+
+=== Section : Work Activities ===
+Working with Computers — Using computers and computer systems (including hardware and software) to program, write software, set up functions, enter data, or process information.
+Getting Information — Observing, receiving, and otherwise obtaining information from all relevant sources.
+Identifying Objects, Actions, and Events — Identifying information by categorizing, estimating, recognizing differences or similarities, and detecting changes in circumstances or events.
+Making Decisions and Solving Problems — Analyzing information and evaluating results to choose the best solution and solve problems.
+Thinking Creatively — Developing, designing, or creating new applications, ideas, relationships, systems, or products, including artistic contributions.
+Processing Information — Compiling, coding, categorizing, calculating, tabulating, auditing, or verifying information or data.
+Analyzing Data or Information — Identifying the underlying principles, reasons, or facts of information by breaking down information or data into separate parts.
+Interpreting the Meaning of Information for Others — Translating or explaining what information means and how it can be used.
+Organizing, Planning, and Prioritizing Work — Developing specific goals and plans to prioritize, organize, and accomplish your work.
+Communicating with Supervisors, Peers, or Subordinates — Providing information to supervisors, co-workers, and subordinates by telephone, in written form, e-mail, or in person.
+Updating and Using Relevant Knowledge — Keeping up-to-date technically and applying new knowledge to your job.
+Monitoring Processes, Materials, or Surroundings — Monitoring and reviewing information from materials, events, or the environment, to detect or assess problems.
+Evaluating Information to Determine Compliance with Standards — Using relevant information and individual judgment to determine whether events or processes comply with laws, regulations, or standards.
+Judging the Qualities of Objects, Services, or People — Assessing the value, importance, or quality of things or people.
+Developing Objectives and Strategies — Establishing long-range objectives and specifying the strategies and actions to achieve them.
+Communicating with People Outside the Organization — Communicating with people outside the organization, representing the organization to customers, the public, government, and other external sources. This information can be exchanged in person, in writing, or by telephone or e-mail.
+Documenting/Recording Information — Entering, transcribing, recording, storing, or maintaining information in written or electronic/magnetic form.
+Establishing and Maintaining Interpersonal Relationships — Developing constructive and cooperative working relationships with others, and maintaining them over time.
+Providing Consultation and Advice to Others — Providing guidance and expert advice to management or other groups on technical, systems-, or process-related topics.
+Estimating the Quantifiable Characteristics of Products, Events, or Information — Estimating sizes, distances, and quantities; or determining time, costs, resources, or materials needed to perform a work activity.
+
+=== Section : Detailed Work Activities ===
+Collaborate with others to resolve information technology issues.
+Resolve computer software problems.
+Troubleshoot issues with computer applications or systems.
+Design websites or web applications.
+Update website content.
+Write computer programming code.
+Test software performance.
+Collaborate with others to determine design specifications or details.
+Collaborate with others to develop or implement marketing strategies.
+Prepare graphics or other visual representations of information.
+Implement design or process improvements.
+Update knowledge about emerging industry or technology trends.
+Provide customer service to clients or users.
+Develop models of information or communications systems.
+Analyze operational data to evaluate operations, processes or products.
+Gather customer or product information to determine customer needs.
+Create images or other visual displays.
+Develop detailed project plans.
+Supervise information technology personnel.
+Develop specifications or procedures for website development or maintenance.
+Conduct research to gain information about products or processes.
+Document design or development procedures.
+Provide technical support for computer network issues.
+Write reports or evaluations.
+Develop testing routines or procedures.
+Document network-related activities or tasks.
+Develop diagrams or flow charts of system operation.
+
+=== Section : Work Context ===
+E-Mail — 93% responded “Every day.”
+Work With or Contribute to a Work Group or Team — 81% responded “Extremely important.”
+Spend Time Sitting — 69% responded “Continually or almost continually.”
+Contact With Others — 32% responded “Contact with others most of the time.”
+Importance of Being Exact or Accurate — 67% responded “Extremely important.”
+Determine Tasks, Priorities and Goals
+Telephone Conversations — 34% responded “Once a week or more but not every day.”
+Freedom to Make Decisions
+Time Pressure — 53% responded “Every day.”
+Face-to-Face Discussions with Individuals and Within Teams — 25% responded “Once a year or more but not every month.”
+Impact of Decisions on Co-workers or Company Results — 46% responded “Important results.”
+Frequency of Decision Making — 32% responded “Once a month or more but not every week.”
+Coordinate or Lead Others in Accomplishing Work Activities — 52% responded “Very important.”
+Deal With External Customers or the Public in General — 16% responded “Fairly important.”
+Importance of Repeating Same Tasks — 31% responded “Not important at all.”
+Level of Competition — 69% responded “Moderately competitive.”
+
+=== Section : Job Zone ===
+Title
+Job Zone Four: Considerable Preparation Needed
+Education
+Most of these occupations require a four-year bachelor's degree, but some do not.
+Related Experience
+A considerable amount of work-related skill, knowledge, or experience is needed for these occupations. For example, an accountant must complete four years of college and work for several years in accounting to be considered qualified.
+Job Training
+Employees in these occupations usually need several years of work-related experience, on-the-job training, and/or vocational training.
+Job Zone Examples
+Many of these occupations involve coordinating, supervising, managing, or training others. Examples include real estate brokers, sales managers, database administrators, graphic designers, conservation scientists, art directors, and cost estimators.
+SVP Range
+(7.0 to < 8.0)
+
+=== Section : Training & Credentials ===
+State training
+Local training
+Certifications
+Find certifications nationwide
+
+=== Section : Apprenticeship Opportunities ===
+Example apprenticeship titles for this occupation:
+Digital Accessibility Technician (Nof)
+User Experience Designer
+User Experience Designer (Nof)
+Web & Digital Interface Designer (Nof)
+Specific title(s) listed above are vetted by industry and approved by the U.S. Department of Labor for use in a Registered Apprenticeship Program.
+
+=== Section : Software Skills ===
+Analytical or scientific software — IBM SPSS Statistics Hot Technology ; SAS Hot Technology ; The MathWorks MATLAB Hot Technology
+Application server software — Docker Hot Technology ; GitHub Hot Technology ; Red Hat OpenShift Hot Technology ; Spring Boot Hot Technology ; 2 more
+Business intelligence and data analysis software — IBM Cognos Impromptu; Oracle Business Intelligence Enterprise Edition; Qlik Tech QlikView; Tableau Hot Technology ; 1 more
+Cloud-based data access and sharing software — Dropbox; Google Drive; Slack Hot Technology
+Cloud-based management software — Amazon Web Services AWS CloudFormation Hot Technology ; IBM WebSphere; Splunk Enterprise Hot Technology
+Communications server software — IBM Domino
+Computer based training software — Moodle
+Configuration management software — Chef Hot Technology ; Perforce Helix software; Puppet Hot Technology
+Content workflow software — Atlassian JIRA ; Sitecore CMS
+Customer relationship management CRM software — Oracle Eloqua; Salesforce software Hot Technology
+Data base management system software — Amazon DynamoDB Hot Technology ; Apache Hive Hot Technology ; Elasticsearch Hot Technology ; Oracle PL/SQL Hot Technology ; 10 more
+Data base reporting software — Microsoft SQL Server Reporting Services SSRS Hot Technology ; SAP Crystal Reports
+Data base user interface and query software — Airtable; Amazon Elastic Compute Cloud EC2 Hot Technology ; Blackboard software; Transact-SQL Hot Technology ; 10 more
+Data mining software — Google Analytics Hot Technology
+Desktop communications software — Skype
+Desktop publishing software — Adobe InDesign Hot Technology ; Microsoft Publisher
+Development environment software — Apache Kafka Hot Technology ; Apache Maven Hot Technology ; Go Hot Technology ; Oracle Java 2 Platform Enterprise Edition J2EE Hot Technology ; 16 more
+Document management software — Adobe Acrobat Hot Technology ; Microsoft SharePoint Hot Technology
+Electronic mail software — IBM Notes
+Enterprise application integration software — Common gateway interface CGI; Extensible markup language XML Hot Technology ; IBM InfoSphere DataStage; Microsoft SQL Server Integration Services SSIS Hot Technology ; 3 more
+Enterprise resource planning ERP software — Microsoft Dynamics; Oracle Fusion Applications; Oracle PeopleSoft Hot Technology ; SAP software Hot Technology ; 4 more
+Enterprise system management software — IBM Power Systems software
+Expert system software — Ansible software Hot Technology
+File versioning software — Apache Subversion SVN Hot Technology ; Git Hot Technology
+Financial analysis software — Delphi Technology
+Graphical user interface development software — Figma ; Salesforce Visualforce
+Graphics or photo imaging software — Adobe Creative Cloud software ; Adobe Illustrator ; JamBoard; Trimble SketchUp Pro Hot Technology ; 3 more
+Industrial control software — Chatbot software
+Instant messaging software — Blink
+Metadata management software — Quest Erwin Data Modeler
+Multi-media educational software — Nearpod
+Network monitoring software — Nagios; Wireshark
+Object or component oriented development software — Apache Spark Hot Technology ; jQuery Hot Technology ; Scala Hot Technology ; TypeScript ; 15 more
+Object oriented data base management software — Hibernate ORM Hot Technology ; PostgreSQL Hot Technology
+Office suite software — Microsoft Office software Hot Technology
+Operating system software — Apple iOS Hot Technology ; Google Android Hot Technology ; Microsoft Windows Server Hot Technology ; UNIX Shell Hot Technology ; 12 more
+Portal server software — Apache HTTP Server
+Presentation software — Apple Keynote; Google Slides
+Process mapping and design software — InVision software; Microsoft Visio Hot Technology
+Program testing software — Hewlett Packard LoadRunner; JUnit Hot Technology ; Selenium Hot Technology ; UserZoom ; 1 more
+Project management software — Atlassian Confluence Hot Technology ; Microsoft Project Hot Technology ; Oracle Primavera Enterprise Project Portfolio Management Hot Technology
+Requirements analysis and system architecture software — Unified modeling language UML
+Sales and marketing software — Google Ads; HubSpot software Hot Technology
+Spreadsheet software — Microsoft Excel Hot Technology
+Storage networking software — Amazon Simple Storage Service S3
+Transaction security and virus protection software — NortonLifeLock cybersecurity software
+Transaction server software — Customer information control system CICS; Microsoft Internet Information Services (IIS)
+Video conferencing software — Cisco Webex Hot Technology ; Google Meet
+Video creation and editing software — Adobe After Effects Hot Technology ; Flipgrid; Screencastify; YouTube ; 3 more
+Web page creation and editing software — Adobe Dreamweaver; Axure RP; Google Sites; Social media sites
+Web platform development software — Bootstrap Hot Technology ; React ; Spring Framework Hot Technology ; Vue.js Hot Technology ; 36 more
+Word processing software — 3M Post-it App; Evernote; Google Docs Hot Technology
+
+=== Section : Essential Skills ===
+Reading Comprehension — Understanding written sentences and paragraphs in work-related documents.
+Critical Thinking — Using logic and reasoning to identify the strengths and weaknesses of alternative solutions, conclusions, or approaches to problems.
+Active Learning — Understanding the implications of new information for both current and future problem-solving and decision-making.
+Active Listening — Giving full attention to what other people are saying, taking time to understand the points being made, asking questions as appropriate, and not interrupting at inappropriate times.
+Monitoring — Monitoring/Assessing performance of yourself, other individuals, or organizations to make improvements or take corrective action.
+Speaking — Talking to others to convey information effectively.
+Writing — Communicating effectively in writing as appropriate for the needs of the audience.
+
+=== Section : Transferable Skills ===
+Judgment and Decision Making — Considering the relative costs and benefits of potential actions to choose the most appropriate one.
+Complex Problem Solving — Identifying complex problems and reviewing related information to develop and evaluate options and implement solutions.
+Programming — Writing computer programs for various purposes.
+Operations Analysis — Analyzing needs and product requirements to create a design.
+Time Management — Managing one's own time and the time of others.
+
+=== Section : Knowledge ===
+Computers and Electronics — Knowledge of circuit boards, processors, chips, electronic equipment, and computer hardware and software, including applications and programming.
+English Language — Knowledge of the structure and content of the English language including the meaning and spelling of words, and rules of composition and grammar.
+Customer and Personal Service — Knowledge of principles and processes for providing customer and personal services. This includes customer needs assessment, meeting quality standards for services, and evaluation of customer satisfaction.
+Administration and Management — Knowledge of business and management principles involved in strategic planning, resource allocation, human resources modeling, leadership technique, production methods, and coordination of people and resources.
+
+=== Section : Education ===
+How much education does a new hire need to perform a job in this occupation? Respondents said:
+52% responded: Bachelor’s degree required
+30% responded: Post-baccalaureate certificate required
+16% responded: Associate’s degree or other 2-year degree required
+
+=== Section : Abilities ===
+Written Comprehension — The ability to read and understand information and ideas presented in writing.
+Near Vision — The ability to see details at close range (within a few feet of the observer).
+Problem Sensitivity — The ability to tell when something is wrong or is likely to go wrong. It does not involve solving the problem, only recognizing that there is a problem.
+Deductive Reasoning — The ability to apply general rules to specific problems to produce answers that make sense.
+Oral Comprehension — The ability to listen to and understand information and ideas presented through spoken words and sentences.
+Fluency of Ideas — The ability to come up with a number of ideas about a topic (the number of ideas is important, not their quality, correctness, or creativity).
+Information Ordering — The ability to arrange things or actions in a certain order or pattern according to a specific rule or set of rules (e.g., patterns of numbers, letters, words, pictures, mathematical operations).
+Oral Expression — The ability to communicate information and ideas in speaking so others will understand.
+Written Expression — The ability to communicate information and ideas in writing so others will understand.
+Originality — The ability to come up with unusual or clever ideas about a given topic or situation, or to develop creative ways to solve a problem.
+Speech Recognition — The ability to identify and understand the speech of another person.
+Flexibility of Closure — The ability to identify or detect a known pattern (a figure, object, word, or sound) that is hidden in other distracting material.
+Inductive Reasoning — The ability to combine pieces of information to form general rules or conclusions (includes finding a relationship among seemingly unrelated events).
+Category Flexibility — The ability to generate or use different sets of rules for combining or grouping things in different ways.
+Selective Attention — The ability to concentrate on a task over a period of time without being distracted.
+Speech Clarity — The ability to speak clearly so others can understand you.
+
+=== Section : Interests ===
+Investigative — Work involves studying and researching non-living objects, living organisms, disease or other forms of impairment, or human behavior. Investigative occupations are often associated with physical, life, medical, or social sciences, and can be found in the fields of humanities, mathematics/statistics, information technology, or health care service.
+Artistic — Work involves creating original visual artwork, performances, written works, food, or music for a variety of media, or applying artistic principles to the design of various objects and materials. Artistic occupations are often associated with visual arts, applied arts and design, performing arts, music, creative writing, media, or culinary art. Applied Arts and Design — Work involves applying artistic principles to the design and creation of various objects and materials. Related occupations Visual Arts — Work involves creating original visual artwork for a variety of media and purposes using various techniques and software. Related occupations
+Applied Arts and Design — Work involves applying artistic principles to the design and creation of various objects and materials.
+Visual Arts — Work involves creating original visual artwork for a variety of media and purposes using various techniques and software.
+Conventional — Work involves following procedures and regulations to organize information or data, typically in a business setting. Conventional occupations are often associated with office work, accounting, mathematics/statistics, information technology, finance, or human resources. Information Technology — Work involves designing, developing, testing, and maintaining computer software, hardware, networks, and systems. Related occupations
+Information Technology — Work involves designing, developing, testing, and maintaining computer software, hardware, networks, and systems.
+
+=== Section : Work Styles ===
+Innovation — A tendency to be inventive, to be imaginative, and to adopt new perspectives on ways to accomplish work.
+Adaptability — A tendency to be open to and comfortable with change, new experiences, or ideas at work.
+Intellectual Curiosity — A tendency to seek out and acquire new work-related knowledge and obtain a deep understanding of work-related subjects.
+Attention to Detail — A tendency to be detail-oriented, organized, and thorough in completing work.
+Dependability — A tendency to be reliable, responsible, and consistent in meeting work-related obligations.
+
+=== Section : Wages & Employment Trends ===
+Median wages (2025)
+$50.00 hourly, $104,000 annual
+State wages
+Local wages
+Employment (2025)
+132,700 employees
+Projected growth (2025-2035)
+Faster than average (5% to 6%)
+Projected job openings (2025-2035)
+8,300
+State trends
+Top industries (2025)
+Information Professional, Scientific, and Technical Services
+Source: Bureau of Labor Statistics 2025 wage data external site and 2025-2035 employment projections external site . “Projected growth” represents the estimated change in total employment over the projections period (2025-2035). “Projected job openings” represent openings due to growth and replacement.
+
+=== Section : Job Openings on the Web ===
+State job openings
+Local job openings
+
+=== Section : Related Occupations ===
+15-1251.00 Computer Programmers
+15-1211.00 Computer Systems Analysts Bright Outlook
+15-1299.08 Computer Systems Engineers/Architects Bright Outlook
+15-1242.00 Database Administrators
+15-1243.00 Database Architects Bright Outlook
+27-1024.00 Graphic Designers
+15-1252.00 Software Developers Bright Outlook
+15-1255.01 Video Game Designers Bright Outlook
+15-1299.01 Web Administrators Bright Outlook
+15-1254.00 Web Developers
+
+=== Section : Professional Associations ===
+Disclaimer: Sources are listed to provide additional information on related jobs, specialties, and/or industries. Links to non-DOL Internet sites are provided for your convenience and do not constitute an endorsement.
+O*NET Ally
+Actively assisted with the O*NET data collection, helping to identify occupational experts who can be surveyed about their work in the occupation.
+View the list of Allies
+American Webmasters Association external site
+Association for Computing Machinery external site
+Association for Information Science and Technology external site
+Computer Graphics Society external site
+Computing Research Association external site
+Design Management Institute external site
+IEEE Computer Society external site
+Interaction Design Association external site
+Internet Society external site
+National Center for Women and Information Technology external site
+Society of Digital Agencies external site
+The HTML Writers Guild external site
+The Institution of Engineering and Technology external site
+User Experience Professionals Association International external site
+Web Professionals Global external site
+CompTIA external site
+International Web Association external site
+Loading...

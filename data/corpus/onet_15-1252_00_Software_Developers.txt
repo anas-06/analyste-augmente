@@ -1,0 +1,319 @@
+Titre : Software Developers
+Code O*NET-SOC : 15-1252.00
+Source : https://www.onetonline.org/link/summary/15-1252.00
+Correspond aux Job Title du dataset : Software Engineer, Developer, Software Development Engineer, Software Developer, Full Stack Engineer
+Licence : O*NET OnLine, U.S. Department of Labor, Employment and Training Administration, CC BY 4.0 (https://www.onetcenter.org/license_db.html). Converti en texte ; menus et liens de navigation retirés.
+
+=== Section : Summary ===
+Research, design, and develop computer and network software or specialized utility programs. Analyze user needs and develop software solutions, applying principles and techniques of computer science, engineering, and mathematical analysis. Update software or enhance existing software capabilities. May work with computer hardware engineers to integrate hardware and software systems, and develop specifications and performance requirements. May maintain databases within an application area, working individually or coordinating database development as part of a team.
+Sample of reported job titles: Application Developer, Application Integration Engineer, Developer, DevOps Engineer (Development Operations Engineer), Infrastructure Engineer, Software Architect, Software Developer, Software Development Engineer, Software Engineer, Systems Engineer
+
+=== Section : Tasks ===
+Analyze user needs and software requirements to determine feasibility of design within time and cost constraints.
+Develop or direct software system testing or validation procedures, programming, or documentation.
+Confer with systems analysts, engineers, programmers and others to design systems and to obtain information on project limitations and capabilities, performance requirements and interfaces.
+Modify existing software to correct errors, adapt it to new hardware, or upgrade interfaces and improve performance.
+Prepare reports or correspondence concerning project specifications, activities, or status.
+Analyze information to determine, recommend, and plan installation of a new system or modification of an existing system.
+Store, retrieve, and manipulate data for analysis of system capabilities and requirements.
+Design, develop and modify software systems, using scientific analysis and mathematical models to predict and measure outcomes and consequences of design.
+Determine system performance standards.
+Consult with customers or other departments on project status, proposals, or technical issues, such as software system design or maintenance.
+Confer with data processing or project managers to obtain information on limitations or capabilities for data processing projects.
+Monitor functioning of equipment to ensure system operates in conformance with specifications.
+Coordinate installation of software system.
+Supervise the work of programmers, technologists and technicians and other engineering and scientific personnel.
+Supervise and assign work to programmers, designers, technologists, technicians, or other engineering or scientific personnel.
+Obtain and evaluate information on factors such as reporting formats required, costs, or security needs to determine hardware configuration.
+Train users to use new or modified equipment.
+
+=== Section : Work Activities ===
+Working with Computers — Using computers and computer systems (including hardware and software) to program, write software, set up functions, enter data, or process information.
+Processing Information — Compiling, coding, categorizing, calculating, tabulating, auditing, or verifying information or data.
+Making Decisions and Solving Problems — Analyzing information and evaluating results to choose the best solution and solve problems.
+Thinking Creatively — Developing, designing, or creating new applications, ideas, relationships, systems, or products, including artistic contributions.
+Communicating with Supervisors, Peers, or Subordinates — Providing information to supervisors, co-workers, and subordinates by telephone, in written form, e-mail, or in person.
+Analyzing Data or Information — Identifying the underlying principles, reasons, or facts of information by breaking down information or data into separate parts.
+Updating and Using Relevant Knowledge — Keeping up-to-date technically and applying new knowledge to your job.
+Organizing, Planning, and Prioritizing Work — Developing specific goals and plans to prioritize, organize, and accomplish your work.
+Getting Information — Observing, receiving, and otherwise obtaining information from all relevant sources.
+Evaluating Information to Determine Compliance with Standards — Using relevant information and individual judgment to determine whether events or processes comply with laws, regulations, or standards.
+Documenting/Recording Information — Entering, transcribing, recording, storing, or maintaining information in written or electronic/magnetic form.
+Developing Objectives and Strategies — Establishing long-range objectives and specifying the strategies and actions to achieve them.
+Monitoring Processes, Materials, or Surroundings — Monitoring and reviewing information from materials, events, or the environment, to detect or assess problems.
+Identifying Objects, Actions, and Events — Identifying information by categorizing, estimating, recognizing differences or similarities, and detecting changes in circumstances or events.
+Interpreting the Meaning of Information for Others — Translating or explaining what information means and how it can be used.
+Establishing and Maintaining Interpersonal Relationships — Developing constructive and cooperative working relationships with others, and maintaining them over time.
+Scheduling Work and Activities — Scheduling events, programs, and activities, as well as the work of others.
+Providing Consultation and Advice to Others — Providing guidance and expert advice to management or other groups on technical, systems-, or process-related topics.
+
+=== Section : Detailed Work Activities ===
+Monitor computer system performance to ensure proper operation.
+Analyze project data to determine specifications or requirements.
+Develop testing routines or procedures.
+Manage information technology projects or system activities.
+Modify software programs to improve performance.
+Collaborate with others to determine design specifications or details.
+Coordinate software or hardware installation.
+Communicate project information to others.
+Assess database performance.
+Prepare data for analysis.
+Apply mathematical principles or statistical approaches to solve problems in scientific or applied fields.
+Design software applications.
+Supervise information technology personnel.
+Develop performance metrics or standards related to information technology.
+Provide technical support for software maintenance or use.
+Collaborate with others to resolve information technology issues.
+Assign duties or work schedules to employees.
+Teach others to use computer equipment or hardware.
+
+=== Section : Work Context ===
+Spend Time Sitting — 95% responded “Continually or almost continually.”
+Work With or Contribute to a Work Group or Team — 71% responded “Extremely important.”
+E-Mail — 13% responded “Once a year or more but not every month.”
+Freedom to Make Decisions — 46% responded “Some freedom.”
+Importance of Being Exact or Accurate — 44% responded “Very important.”
+Determine Tasks, Priorities and Goals
+Contact With Others — 35% responded “Constant contact with others.”
+Coordinate or Lead Others in Accomplishing Work Activities — 46% responded “Very important.”
+Time Pressure — 40% responded “Once a week or more but not every day.”
+Telephone Conversations
+Work Outcomes and Results of Other Workers — 50% responded “High responsibility.”
+Importance of Repeating Same Tasks
+Indoors, Environmentally Controlled — 25% responded “Once a year or more but not every month.”
+Spend Time Using Your Hands to Handle, Control, or Feel Objects, Tools, or Controls
+Duration of Typical Work Week — 90% responded “40 hours.”
+Level of Competition — 40% responded “Highly competitive.”
+Face-to-Face Discussions with Individuals and Within Teams — 25% responded “Once a year or more but not every month.”
+
+=== Section : Job Zone ===
+Title
+Job Zone Four: Considerable Preparation Needed
+Education
+Most of these occupations require a four-year bachelor's degree, but some do not.
+Related Experience
+A considerable amount of work-related skill, knowledge, or experience is needed for these occupations. For example, an accountant must complete four years of college and work for several years in accounting to be considered qualified.
+Job Training
+Employees in these occupations usually need several years of work-related experience, on-the-job training, and/or vocational training.
+Job Zone Examples
+Many of these occupations involve coordinating, supervising, managing, or training others. Examples include real estate brokers, sales managers, database administrators, graphic designers, conservation scientists, art directors, and cost estimators.
+SVP Range
+(7.0 to < 8.0)
+
+=== Section : Training & Credentials ===
+State training
+Local training
+Certifications
+Find certifications nationwide
+State licenses
+
+=== Section : Apprenticeship Opportunities ===
+Example apprenticeship titles for this occupation:
+Application Developer
+Commercial Drone Software Developer
+Devops Engineer (Nof)
+Software Developer (Nof)
+Specific title(s) listed above are vetted by industry and approved by the U.S. Department of Labor for use in a Registered Apprenticeship Program.
+
+=== Section : Software Skills ===
+Access software — Citrix cloud computing software; PuTTY
+Administration software — Software distribution management software
+Analytical or scientific software — IBM SPSS Statistics Hot Technology ; SAS Hot Technology ; TensorFlow Hot Technology ; The MathWorks MATLAB Hot Technology ; 6 more
+Application server software — Atlassian Bitbucket Hot Technology ; GitLab Hot Technology ; Red Hat OpenShift Hot Technology ; Spring Boot ; 7 more
+Authentication server software — Single sign-on SSO
+Backup or archival software — Backup and archival software; Veritas NetBackup
+Business intelligence and data analysis software — Alteryx software Hot Technology ; Google Looker Analytics Hot Technology ; Microsoft Power BI Hot Technology ; Tableau Hot Technology ; 4 more
+Cloud-based data access and sharing software — Dropbox; Google Drive; Platform as a service PaaS; Slack Hot Technology
+Cloud-based management software — Amazon Web Services AWS CloudFormation Hot Technology ; IBM WebSphere MQ Hot Technology ; Oracle Cloud software Hot Technology ; Splunk Enterprise Hot Technology ; 2 more
+Clustering software — VMware
+Communications server software — IBM Domino
+Computer based training software — Moodle
+Configuration management software — Chef Hot Technology ; IBM Terraform ; Perforce Helix software; Puppet Hot Technology ; 6 more
+Content workflow software — Atlassian JIRA ; Emerald Software Group Emerald Green Office
+Customer relationship management CRM software — Blackbaud The Raiser's Edge; Oracle Eloqua; Salesforce software Hot Technology
+Data base management system software — Amazon DynamoDB Hot Technology ; Oracle Database Hot Technology ; Oracle PL/SQL Hot Technology ; Redis Hot Technology ; 21 more
+Data base reporting software — Microsoft SQL Server Reporting Services SSRS Hot Technology ; Oracle Business Intelligence Discoverer; SAP Business Intelligence; SAP Crystal Reports ; 3 more
+Data base user interface and query software — Airtable; Blackboard software; GraphQL Hot Technology ; Prometheus Hot Technology ; 16 more
+Data mining software — Google Analytics Hot Technology ; Snowflake Hot Technology
+Desktop communications software — Skype
+Desktop publishing software — Adobe InDesign Hot Technology ; Microsoft Publisher
+Development environment software — Apache Kafka ; Apache Maven Hot Technology ; Oracle Java 2 Platform Enterprise Edition J2EE Hot Technology ; Oracle SQL Developer Hot Technology ; 62 more
+Device drivers or system software — Microsoft DirectX
+Document management software — Adobe Acrobat Hot Technology ; Document management system software; Microsoft SharePoint Hot Technology
+Electronic mail software — Google Gmail; IBM Notes; Microsoft Exchange; Microsoft Outlook Hot Technology
+Enterprise application integration software — Jenkins CI ; Microsoft Power Automate Hot Technology ; Microsoft Power Platform software Hot Technology ; Microsoft SQL Server Integration Services SSIS Hot Technology ; 7 more
+Enterprise resource planning ERP software — Oracle PeopleSoft Hot Technology ; SAP ERP Hot Technology ; SAP software Hot Technology ; Workday software Hot Technology ; 9 more
+Enterprise system management software — IBM Power Systems software
+Expert system software — Ansible software Hot Technology
+File versioning software — Apache Subversion SVN Hot Technology ; Git ; Version control software
+Filesystem software — File server software
+Financial analysis software — Delphi Technology; Oracle E-Business Suite Financials
+Graphical user interface development software — Figma Hot Technology ; Grafana Labs Grafana Cloud Hot Technology ; Graphical user interface GUI builder software; Salesforce Visualforce ; 1 more
+Graphics or photo imaging software — Adobe Creative Cloud software Hot Technology ; Adobe Illustrator Hot Technology ; JamBoard; Trimble SketchUp Pro Hot Technology ; 4 more
+Information retrieval or search software — Apache Avro; LexisNexis
+Instant messaging software — Blink; GroupMe
+Internet directory services software — Microsoft Active Directory Hot Technology
+Internet protocol IP multimedia subsystem software — Voice over internet protocol VoIP system software
+Map creation software — ESRI ArcGIS software Hot Technology
+Metadata management software — Informatica software Hot Technology ; Quest Erwin Data Modeler; Talend Data Fabric
+Network conferencing software — LogMeIn GoToWebinar
+Network monitoring software — Nagios; Wireshark
+Network operation system software — IBM z/OS operating systems
+Network security and virtual private network VPN equipment software — Firewall software; Virtual private networking VPN software
+Object or component oriented development software — Apache Spark Hot Technology ; jQuery Hot Technology ; Scala Hot Technology ; TypeScript ; 34 more
+Object oriented data base management software — Hibernate ORM Hot Technology ; PostgreSQL
+Office suite software — LibreOffice; Microsoft Office software Hot Technology
+Operating system software — Apple iOS Hot Technology ; Google Android Hot Technology ; Microsoft Windows Server Hot Technology ; UNIX Shell Hot Technology ; 21 more
+Platform interconnectivity software — Migration software
+Portal server software — Apache HTTP Server
+Presentation software — Google Slides; Microsoft PowerPoint Hot Technology
+Procedure management software — Apache Airflow Hot Technology
+Process mapping and design software — Microsoft Visio Hot Technology
+Program testing software — Hewlett Packard LoadRunner; JUnit Hot Technology ; Selenium Hot Technology ; SonarQube ; 21 more
+Project management software — Atlassian Confluence Hot Technology ; Microsoft Team Foundation Server Hot Technology ; Microsoft Teams Hot Technology ; Oracle Primavera Enterprise Project Portfolio Management Hot Technology ; 1 more
+Requirements analysis and system architecture software — IBM Rational RequisitePro; Requirements management software; Unified modeling language UML
+Sales and marketing software — Marketo Marketing Automation Hot Technology
+Spreadsheet software — Google Sheets Hot Technology ; Microsoft Excel Hot Technology
+Storage networking software — Amazon Simple Storage Service S3; Storage area network SAN software
+Switch or router software — Border Gateway Protocol BGP Hot Technology
+Transaction security and virus protection software — Encryption software; McAfee; NortonLifeLock cybersecurity software
+Transaction server software — Customer information control system CICS; IBM Middleware; Microsoft Internet Information Services (IIS); Object Management Group Object Request Broker ; 1 more
+Video conferencing software — Cisco Webex Hot Technology ; Google Meet; LogMeIn GoToMeeting; Zoom Hot Technology ; 1 more
+Video creation and editing software — Adobe After Effects Hot Technology ; Flipgrid; Screencastify; YouTube ; 1 more
+Web page creation and editing software — Adobe Dreamweaver; Google Sites; Social media sites; WordPress Hot Technology ; 1 more
+Web platform development software — Bootstrap Hot Technology ; React ; Spring Framework ; Vue.js Hot Technology ; 31 more
+Word processing software — 3M Post-it App; Google Docs Hot Technology ; Microsoft OneNote; Microsoft Word Hot Technology ; 1 more
+
+=== Section : Essential Skills ===
+Critical Thinking — Using logic and reasoning to identify the strengths and weaknesses of alternative solutions, conclusions, or approaches to problems.
+Active Learning — Understanding the implications of new information for both current and future problem-solving and decision-making.
+Reading Comprehension — Understanding written sentences and paragraphs in work-related documents.
+Active Listening — Giving full attention to what other people are saying, taking time to understand the points being made, asking questions as appropriate, and not interrupting at inappropriate times.
+Writing — Communicating effectively in writing as appropriate for the needs of the audience.
+Speaking — Talking to others to convey information effectively.
+Monitoring — Monitoring/Assessing performance of yourself, other individuals, or organizations to make improvements or take corrective action.
+
+=== Section : Transferable Skills ===
+Programming — Writing computer programs for various purposes.
+Judgment and Decision Making — Considering the relative costs and benefits of potential actions to choose the most appropriate one.
+Systems Analysis — Determining how a system should work and how changes in conditions, operations, and the environment will affect outcomes.
+Complex Problem Solving — Identifying complex problems and reviewing related information to develop and evaluate options and implement solutions.
+Systems Evaluation — Identifying measures or indicators of system performance and the actions needed to improve or correct performance, relative to the goals of the system.
+Technology Design — Generating or adapting equipment and technology to serve user needs.
+Operations Analysis — Analyzing needs and product requirements to create a design.
+Time Management — Managing one's own time and the time of others.
+Coordination — Adjusting actions in relation to others' actions.
+
+=== Section : Knowledge ===
+Computers and Electronics — Knowledge of circuit boards, processors, chips, electronic equipment, and computer hardware and software, including applications and programming.
+Customer and Personal Service — Knowledge of principles and processes for providing customer and personal services. This includes customer needs assessment, meeting quality standards for services, and evaluation of customer satisfaction.
+Mathematics — Knowledge of arithmetic, algebra, geometry, calculus, statistics, and their applications.
+English Language — Knowledge of the structure and content of the English language including the meaning and spelling of words, and rules of composition and grammar.
+
+=== Section : Education ===
+How much education does a new hire need to perform a job in this occupation? Respondents said:
+85% responded: Bachelor’s degree required
+5% responded: Associate’s degree or other 2-year degree required
+5% responded: Master’s degree required
+
+=== Section : Abilities ===
+Deductive Reasoning — The ability to apply general rules to specific problems to produce answers that make sense.
+Near Vision — The ability to see details at close range (within a few feet of the observer).
+Oral Comprehension — The ability to listen to and understand information and ideas presented through spoken words and sentences.
+Oral Expression — The ability to communicate information and ideas in speaking so others will understand.
+Problem Sensitivity — The ability to tell when something is wrong or is likely to go wrong. It does not involve solving the problem, only recognizing that there is a problem.
+Written Comprehension — The ability to read and understand information and ideas presented in writing.
+Information Ordering — The ability to arrange things or actions in a certain order or pattern according to a specific rule or set of rules (e.g., patterns of numbers, letters, words, pictures, mathematical operations).
+Category Flexibility — The ability to generate or use different sets of rules for combining or grouping things in different ways.
+Inductive Reasoning — The ability to combine pieces of information to form general rules or conclusions (includes finding a relationship among seemingly unrelated events).
+Written Expression — The ability to communicate information and ideas in writing so others will understand.
+Speech Recognition — The ability to identify and understand the speech of another person.
+Fluency of Ideas — The ability to come up with a number of ideas about a topic (the number of ideas is important, not their quality, correctness, or creativity).
+Originality — The ability to come up with unusual or clever ideas about a given topic or situation, or to develop creative ways to solve a problem.
+Selective Attention — The ability to concentrate on a task over a period of time without being distracted.
+Speech Clarity — The ability to speak clearly so others can understand you.
+
+=== Section : Interests ===
+Investigative — Work involves studying and researching non-living objects, living organisms, disease or other forms of impairment, or human behavior. Investigative occupations are often associated with physical, life, medical, or social sciences, and can be found in the fields of humanities, mathematics/statistics, information technology, or health care service. Mathematics/Statistics — Work involves developing and applying mathematics and statistical theory and methods. Related occupations
+Mathematics/Statistics — Work involves developing and applying mathematics and statistical theory and methods.
+Conventional — Work involves following procedures and regulations to organize information or data, typically in a business setting. Conventional occupations are often associated with office work, accounting, mathematics/statistics, information technology, finance, or human resources. Information Technology — Work involves designing, developing, testing, and maintaining computer software, hardware, networks, and systems. Related occupations Mathematics/Statistics — Work involves developing and applying mathematics and statistical theory and methods. Related occupations
+Information Technology — Work involves designing, developing, testing, and maintaining computer software, hardware, networks, and systems.
+Mathematics/Statistics — Work involves developing and applying mathematics and statistical theory and methods.
+
+=== Section : Work Styles ===
+Innovation — A tendency to be inventive, to be imaginative, and to adopt new perspectives on ways to accomplish work.
+Adaptability — A tendency to be open to and comfortable with change, new experiences, or ideas at work.
+Achievement Orientation — A tendency to establish and maintain personally challenging work-related goals, set high work-related standards, and exert high effort toward meeting those goals and standards.
+Intellectual Curiosity — A tendency to seek out and acquire new work-related knowledge and obtain a deep understanding of work-related subjects.
+Attention to Detail — A tendency to be detail-oriented, organized, and thorough in completing work.
+Dependability — A tendency to be reliable, responsible, and consistent in meeting work-related obligations.
+
+=== Section : Wages & Employment Trends ===
+Median wages (2025)
+$65.38 hourly, $135,980 annual
+State wages
+Local wages
+Employment (2025)
+1,717,800 employees
+Projected growth (2025-2035)
+Much faster than average (7% or higher)
+Projected job openings (2025-2035)
+95,300
+State trends
+Top industries (2025)
+Professional, Scientific, and Technical Services Information
+Source: Bureau of Labor Statistics 2025 wage data external site and 2025-2035 employment projections external site . “Projected growth” represents the estimated change in total employment over the projections period (2025-2035). “Projected job openings” represent openings due to growth and replacement.
+
+=== Section : Job Openings on the Web ===
+State job openings
+Local job openings
+
+=== Section : Related Occupations ===
+17-2061.00 Computer Hardware Engineers Bright Outlook
+15-1241.00 Computer Network Architects Bright Outlook
+15-1251.00 Computer Programmers
+15-1211.00 Computer Systems Analysts Bright Outlook
+15-1299.08 Computer Systems Engineers/Architects Bright Outlook
+15-1242.00 Database Administrators
+15-1243.00 Database Architects Bright Outlook
+15-1299.05 Information Security Engineers Bright Outlook
+15-1253.00 Software Quality Assurance Analysts and Testers Bright Outlook
+15-1254.00 Web Developers
+
+=== Section : Professional Associations ===
+Disclaimer: Sources are listed to provide additional information on related jobs, specialties, and/or industries. Links to non-DOL Internet sites are provided for your convenience and do not constitute an endorsement.
+O*NET Ally
+Actively assisted with the O*NET data collection, helping to identify occupational experts who can be surveyed about their work in the occupation.
+View the list of Allies
+Association for Computing Machinery external site
+Association for Information Science and Technology external site
+Association for Information Systems external site
+Association for the Advancement of Artificial Intelligence external site
+Association for Women in Computing external site
+BCS, The Charted Institute for IT external site
+Computer Graphics Society external site
+Computer Professionals for Social Responsibility external site
+Computing Research Association external site
+IEEE Computer Society external site
+Information Processing Society of Japan external site
+Interaction Design Association external site
+International Association for Computer Information Systems external site
+International Association of Computer Science and Information Technology external site
+International Association of Engineers external site
+International Game Developers Association external site
+Internet Society external site
+National Center for Women and Information Technology external site
+National Society of Black Engineers external site
+Open Worldwide Application Security Project external site
+Python Software Foundation external site
+Rocky Mountain Oracle Users Group external site
+Society of Digital Agencies external site
+Software and Information Industry Association external site
+The Institution of Engineering and Technology external site
+User Experience Professionals Association International external site
+World Wide Web Consortium external site
+Midwest Association for Information Systems external site
+Southern Association for Information Systems external site
+CompTIA external site
+Project Management Institute external site
+Loading...
