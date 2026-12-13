@@ -23,3 +23,9 @@ rapport_secours.pdf
 streamlit_run.log
 scenarios_S6_*.bak
 preview_*.png
+
+# Documents personnels (hors livrable)
+preparation_oral.md
+rapport.md
+rapport_latex/
+.vscode/
